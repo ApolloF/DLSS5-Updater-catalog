@@ -3,7 +3,7 @@
   "repository": "ApolloF/DLSS5-Updater-catalog",
   "sections": {
     "renodx": {
-      "updated": "2026-12-08T01:59:04Z",
+      "updated": "2026-12-08T18:23:53Z",
       "sources": [
         {
           "url": "https://github.com/clshortfuse/renodx/releases/download/snapshot/games-index.json",
@@ -135,8 +135,8 @@
               "version": "2026-12-03-8f923e5",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-08",
-              "etag": "\"6b0fced2-3e10200\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:58 GMT",
+              "etag": "\"6b0fcece-3e10200\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:54 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/8f923e508b78836d-renodx-ue-extended.addon64",
               "history": [
@@ -2374,8 +2374,8 @@
               "version": "2026-12-03-4b209b0",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-08",
-              "etag": "\"6b0fced2-273000\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:58 GMT",
+              "etag": "\"6b0fcece-273000\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:54 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/4b209b0711d41851-renodx-ryza2.addon64",
               "history": [
@@ -2533,8 +2533,8 @@
               "version": "2026-12-03-a527718",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-08",
-              "etag": "\"6b0fced1-274200\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:57 GMT",
+              "etag": "\"6b0fced2-274200\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:58 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/a527718143896536-renodx-ryza3.addon64",
               "history": [
@@ -2691,9 +2691,9 @@
               "size": 2386944,
               "version": "2026-10-21-a8b586c",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-06",
-              "etag": "\"6abc1288-246c00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6abc1289-246c00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/a8b586cd9fecf337-renodx-ryza.addon64",
               "history": []
@@ -2720,9 +2720,9 @@
               "size": 6429184,
               "version": "2026-11-12-5e9235a",
               "firstSeen": "2026-11-12T07:09:24Z",
-              "verified": "2026-12-06",
-              "etag": "\"6af54a6f-621a00\"",
-              "lastModified": "Thu, 12 Nov 2026 05:11:11 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6af54a70-621a00\"",
+              "lastModified": "Thu, 12 Nov 2026 05:11:12 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-11/5e9235a08d6a22fd-renodx-atelierryzadx.addon64",
               "history": [
@@ -2953,8 +2953,8 @@
               "version": "2026-12-03-9e5dece",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-08",
-              "etag": "\"6b0fcecf-268800\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:55 GMT",
+              "etag": "\"6b0fced3-268800\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:59 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/9e5dece8f14b6459-renodx-yumia1.addon64",
               "history": [
@@ -9354,8 +9354,8 @@
               "version": "2026-12-03-62bb312",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-08",
-              "etag": "\"6b0fcecc-273a00\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:52 GMT",
+              "etag": "\"6b0fcecf-273a00\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:55 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/62bb312337311e6a-renodx-fantasianneodimension.addon64",
               "history": [
@@ -10537,8 +10537,8 @@
               "version": "2026-11-02-49d6423",
               "firstSeen": "2026-11-02T15:50:41Z",
               "verified": "2026-12-08",
-              "etag": "\"6ae887e6-2b4600\"",
-              "lastModified": "Mon, 02 Nov 2026 12:53:58 GMT",
+              "etag": "\"6ae887e7-2b4600\"",
+              "lastModified": "Mon, 02 Nov 2026 12:53:59 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-11/49d6423d149acd35-renodx-gotsushima.addon64",
               "history": [
@@ -12126,8 +12126,8 @@
               "version": "2026-12-05-57abc82",
               "firstSeen": "2026-12-05T20:28:49Z",
               "verified": "2026-12-08",
-              "etag": "\"6b13c794-33a600\"",
-              "lastModified": "Sat, 05 Dec 2026 08:13:08 GMT",
+              "etag": "\"6b13c795-33a600\"",
+              "lastModified": "Sat, 05 Dec 2026 08:13:09 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/57abc822480ad85a-renodx-helldivers2.addon64",
               "history": [
@@ -13651,8 +13651,8 @@
               "version": "2026-10-21-981cd8e",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-08",
-              "etag": "\"6ac0e4b0-280c00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:12 GMT",
+              "etag": "\"6ac0e4b3-280c00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/981cd8e6908c2a9c-renodx-legohpc.addon64",
               "history": []
@@ -14483,9 +14483,9 @@
               "size": 2532352,
               "version": "2026-10-21-9cdf896",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-06",
-              "etag": "\"6ac0e4b1-26a400\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6ac0e4b2-26a400\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/9cdf8966f6d53c69-renodx-mk8.addon64",
               "history": []
@@ -15244,8 +15244,8 @@
               "version": "2026-12-05-0d622d6",
               "firstSeen": "2026-12-05T20:28:49Z",
               "verified": "2026-12-08",
-              "etag": "\"6b13c796-4dfa00\"",
-              "lastModified": "Sat, 05 Dec 2026 08:13:10 GMT",
+              "etag": "\"6b13c794-4dfa00\"",
+              "lastModified": "Sat, 05 Dec 2026 08:13:08 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/0d622d6f2ef5988b-renodx-metroexodus.addon64",
               "history": [
@@ -15420,8 +15420,8 @@
               "version": "2026-10-21-04bc9fe",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-08",
-              "etag": "\"6ac0e4b3-27a600\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b1-27a600\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/04bc9fee5e3b812e-renodx-metroiddread.addon64",
               "history": []
@@ -15607,8 +15607,8 @@
               "version": "2026-10-21-9eb522e",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-08",
-              "etag": "\"6ac0e4b1-268e00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
+              "etag": "\"6ac0e4b2-268e00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/9eb522e5066e82a5-renodx-mhgu.addon64",
               "history": []
@@ -16142,8 +16142,8 @@
               "version": "2026-12-03-3686d3b",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-08",
-              "etag": "\"6b0fced1-262000\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:57 GMT",
+              "etag": "\"6b0fcecd-262000\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:53 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/3686d3bf063572f2-renodx-nightsofazure1.addon64",
               "history": [
@@ -16300,9 +16300,9 @@
               "size": 2485760,
               "version": "2026-12-03-dc4279e",
               "firstSeen": "2026-12-03T07:18:04Z",
-              "verified": "2026-12-06",
-              "etag": "\"6b0fced1-25ee00\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:57 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6b0fced0-25ee00\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:56 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/dc4279e09803397d-renodx-nightsofazure2.addon64",
               "history": [
@@ -16712,8 +16712,8 @@
               "version": "2026-10-21-6492fe9",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-08",
-              "etag": "\"6abc1288-22fa00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
+              "etag": "\"6abc1289-22fa00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/6492fe9e62d90fdc-renodx-nioh2.addon64",
               "history": []
@@ -17548,8 +17548,8 @@
               "version": "2026-12-03-a128f0d",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-08",
-              "etag": "\"6b0fced0-29f200\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:56 GMT",
+              "etag": "\"6b0fced1-29f200\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:57 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/a128f0d27ab7b17d-renodx-pathfinder2wotr.addon64",
               "history": [
@@ -18151,9 +18151,9 @@
               "size": 2557952,
               "version": "2026-12-03-e0ebe4e",
               "firstSeen": "2026-12-03T07:18:04Z",
-              "verified": "2026-12-07",
-              "etag": "\"6b0fcecd-270800\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:53 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6b0fced1-270800\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:57 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/e0ebe4e919a62c5b-renodx-raidou.addon64",
               "history": [
@@ -19262,9 +19262,9 @@
               "size": 2459648,
               "version": "2026-10-21-a584be1",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-06",
-              "etag": "\"6abc1288-258800\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6abc1289-258800\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/a584be15610172e5-renodx-rotsp.addon64",
               "history": []
@@ -19296,8 +19296,8 @@
               "version": "2026-12-03-336dc29",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-08",
-              "etag": "\"6b0fced2-27f400\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:58 GMT",
+              "etag": "\"6b0fcecd-27f400\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:53 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/336dc29da16856f7-renodx-riseofronin.addon64",
               "history": [
@@ -20217,8 +20217,8 @@
               "version": "2026-10-21-dd9a6be",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-08",
-              "etag": "\"6abc1288-24b200\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
+              "etag": "\"6abc128a-24b200\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/dd9a6be1bab936d1-renodx-shadowgambit.addon64",
               "history": []
@@ -20666,9 +20666,9 @@
               "size": 3408896,
               "version": "2026-12-03-439d9d1",
               "firstSeen": "2026-12-03T07:18:04Z",
-              "verified": "2026-12-07",
-              "etag": "\"6b0fcece-340400\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:54 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6b0fced1-340400\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:57 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/439d9d1785231d92-renodx-smt5.addon64",
               "history": [
@@ -21549,9 +21549,9 @@
               "size": 2385408,
               "version": "2026-10-21-95d69dc",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-06",
-              "etag": "\"6abc128a-246600\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6abc1289-246600\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/95d69dc11790ba56-renodx-sonsoftheforest.addon64",
               "history": []
@@ -21776,9 +21776,9 @@
               "size": 2576384,
               "version": "2026-10-21-964a2e9",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-07",
-              "etag": "\"6ac0e4b4-275000\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:16 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6ac0e4b2-275000\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/964a2e97828c20ec-renodx-splatoon.addon64",
               "history": []
@@ -21810,8 +21810,8 @@
               "version": "2026-10-21-9345234",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-08",
-              "etag": "\"6ac0e4b3-2d6000\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b2-2d6000\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/93452345af06d1cf-renodx-splatoon2.addon64",
               "history": []
@@ -21842,9 +21842,9 @@
               "size": 2678272,
               "version": "2026-10-21-8efd95c",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-07",
-              "etag": "\"6ac0e4b2-28de00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6ac0e4b4-28de00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:16 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/8efd95c6d9472165-renodx-splatoon3.addon64",
               "history": []
@@ -22597,8 +22597,8 @@
               "version": "2026-10-21-7dc8a1e",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-08",
-              "etag": "\"6ac0e4b2-2b2200\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "etag": "\"6ac0e4b3-2b2200\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/7dc8a1e0f6d7b4c3-renodx-supermario3dworld.addon64",
               "history": []
@@ -23990,9 +23990,9 @@
               "size": 2766848,
               "version": "2026-11-27-0603303",
               "firstSeen": "2026-11-27T21:16:12Z",
-              "verified": "2026-12-06",
-              "etag": "\"6b09dda8-2a3800\"",
-              "lastModified": "Fri, 27 Nov 2026 19:44:40 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6b09dda7-2a3800\"",
+              "lastModified": "Fri, 27 Nov 2026 19:44:39 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-11.2/0603303495c3ed5e-renodx-vanhelsingfinalcut.addon64",
               "history": [
@@ -24254,8 +24254,8 @@
               "version": "2026-10-21-160dd57",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-08",
-              "etag": "\"6ac0e4af-2aa600\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:11 GMT",
+              "etag": "\"6ac0e4b2-2aa600\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/160dd578ad65a8e1-renodx-botw.addon64",
               "history": []
@@ -24322,9 +24322,9 @@
               "size": 2739200,
               "version": "2026-10-21-d322d3e",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-07",
-              "etag": "\"6ac0e4b3-29cc00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6ac0e4b5-29cc00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:17 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/d322d3e2abc84e6c-renodx-totk.addon64",
               "history": []
@@ -25016,8 +25016,8 @@
               "version": "2026-11-12-6b37441",
               "firstSeen": "2026-11-12T07:09:24Z",
               "verified": "2026-12-08",
-              "etag": "\"6af54a72-267e00\"",
-              "lastModified": "Thu, 12 Nov 2026 05:11:14 GMT",
+              "etag": "\"6af54a71-267e00\"",
+              "lastModified": "Thu, 12 Nov 2026 05:11:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-11.2/6b37441f280f5d97-renodx-terraria-tml.addon64",
               "history": [
@@ -26443,9 +26443,9 @@
               "size": 1314816,
               "version": "2026-10-21-c32aaee",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-04",
-              "etag": "\"6999a1c8-141000\"",
-              "lastModified": "Sat, 21 Feb 2026 12:15:04 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6999a1c7-141000\"",
+              "lastModified": "Sat, 21 Feb 2026 12:15:03 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/c32aaee51f894864-renodx-xcom2.addon64",
               "history": []
@@ -26472,9 +26472,9 @@
               "size": 3161088,
               "version": "2026-10-21-81ea767",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-06",
-              "etag": "\"6ac0e4b3-303c00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "verified": "2026-12-08",
+              "etag": "\"6ac0e4b5-303c00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:17 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/81ea767c9e2ed5ee-renodx-xenobladechronicles.addon64",
               "history": []
@@ -26619,8 +26619,8 @@
               "version": "2026-10-21-f30df27",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-08",
-              "etag": "\"6abc128b-802800\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:31 GMT",
+              "etag": "\"6abc128a-802800\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/f30df2789583bb9c-renodx-yakuza0.addon64",
               "history": []
@@ -26681,8 +26681,8 @@
               "version": "2026-12-03-9200a55",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-08",
-              "etag": "\"6b0fced2-257000\"",
-              "lastModified": "Wed, 02 Dec 2026 07:54:58 GMT",
+              "etag": "\"6b0fced3-257000\"",
+              "lastModified": "Wed, 02 Dec 2026 07:54:59 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/9200a554e6255c26-renodx-ys10.addon64",
               "history": [
@@ -42642,11 +42642,11 @@
       }
     },
     "luma": {
-      "updated": "2026-12-08T01:59:04Z",
+      "updated": "2026-12-08T18:23:53Z",
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/wiki/Filoppi/Luma-Framework/Home.md",
-          "count": 206
+          "count": 214
         },
         {
           "url": "https://api.github.com/repos/Filoppi/Luma-Framework/releases/latest",
@@ -51386,7 +51386,7 @@
             "DristoforColumb"
           ],
           "status": "working",
-          "notes": "Enable SSAO for XeGTAO.\nIn-game Anti-Aliasing off for DLAA/FSR/XeSS.",
+          "notes": "Enable SSAO for XeGTAO.\nIn-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x.",
           "links": {
             "nexus": "https://www.nexusmods.com/bayonetta/mods/126",
             "other": []
@@ -51448,6 +51448,7 @@
             "DristoforColumb"
           ],
           "status": "working",
+          "notes": "Enable Anti-Aliasing for SMAA and RCAS.\nEnable Ambient Occlusion for XeGTAO.",
           "links": {
             "nexus": "https://www.nexusmods.com/borderlandsgotyenhanced/mods/103",
             "other": []
@@ -51516,6 +51517,71 @@
           "requiresDgVoodoo": false,
           "dgVoodooVersions": [],
           "dgVoodooSetup": []
+        },
+        {
+          "id": "dark-souls-remastered",
+          "name": "Dark Souls Remastered",
+          "authors": [
+            "DristoforColumb"
+          ],
+          "status": "in-progress",
+          "notes": "In-game Anti-Aliasing FXAA or Off for DLAA/FSR/XeSS and SMAA.\nEnable Ambient Occlusion for XeGTAO.",
+          "links": {
+            "discord": "https://discord.com/channels/1161035767917850784/1579802170818039808",
+            "other": []
+          },
+          "requiresDgVoodoo": false,
+          "dgVoodooVersions": [],
+          "dgVoodooSetup": [],
+          "featuresUrl": "https://github.com/Filoppi/Luma-Framework/wiki#dark-souls-remastered"
+        },
+        {
+          "id": "dead-space",
+          "name": "Dead Space",
+          "authors": [
+            "DristoforColumb"
+          ],
+          "status": "in-progress",
+          "links": {
+            "discord": "https://discord.com/channels/1161035767917850784/1573653633076302015",
+            "other": []
+          },
+          "requiresDgVoodoo": false,
+          "dgVoodooVersions": [],
+          "dgVoodooSetup": [],
+          "featuresUrl": "https://github.com/Filoppi/Luma-Framework/wiki#dead-space-trilogy"
+        },
+        {
+          "id": "dead-space-2",
+          "name": "Dead Space 2",
+          "authors": [
+            "DristoforColumb"
+          ],
+          "status": "in-progress",
+          "links": {
+            "discord": "https://discord.com/channels/1161035767917850784/1573653633076302015",
+            "other": []
+          },
+          "requiresDgVoodoo": false,
+          "dgVoodooVersions": [],
+          "dgVoodooSetup": [],
+          "featuresUrl": "https://github.com/Filoppi/Luma-Framework/wiki#dead-space-trilogy"
+        },
+        {
+          "id": "dead-space-3",
+          "name": "Dead Space 3",
+          "authors": [
+            "DristoforColumb"
+          ],
+          "status": "in-progress",
+          "links": {
+            "discord": "https://discord.com/channels/1161035767917850784/1573653633076302015",
+            "other": []
+          },
+          "requiresDgVoodoo": false,
+          "dgVoodooVersions": [],
+          "dgVoodooSetup": [],
+          "featuresUrl": "https://github.com/Filoppi/Luma-Framework/wiki#dead-space-trilogy"
         },
         {
           "id": "deus-ex-human-revolution",
@@ -51731,6 +51797,23 @@
           "featuresUrl": "https://github.com/Filoppi/Luma-Framework/wiki#just-cause-3"
         },
         {
+          "id": "kung-fu-panda",
+          "name": "Kung Fu Panda",
+          "authors": [
+            "DristoforColumb"
+          ],
+          "status": "in-progress",
+          "notes": "In-game FSAA off for DLAA/FSR/XeSS and SMAA T2x.",
+          "links": {
+            "discord": "https://discord.com/channels/1161035767917850784/1575852000698961990",
+            "other": []
+          },
+          "requiresDgVoodoo": false,
+          "dgVoodooVersions": [],
+          "dgVoodooSetup": [],
+          "featuresUrl": "https://github.com/Filoppi/Luma-Framework/wiki#kung-fu-panda"
+        },
+        {
           "id": "lara-croft-and-the-temple-of-osiris",
           "name": "Lara Croft and the Temple of Osiris",
           "authors": [
@@ -51852,6 +51935,7 @@
             "DristoforColumb"
           ],
           "status": "working",
+          "notes": "Enable Anti-Aliasing for SMAA and RCAS.\nEnable Ambient Occlusion for XeGTAO.",
           "links": {
             "nexus": "https://www.nexusmods.com/masseffectlegendaryedition/mods/3413",
             "other": []
@@ -51869,6 +51953,7 @@
             "DristoforColumb"
           ],
           "status": "working",
+          "notes": "In-game Anti-Aliasing: TAA for DLSS/FSR, FXAA for SMAA.",
           "links": {
             "nexus": "https://www.nexusmods.com/masseffectandromeda/mods/1351",
             "other": []
@@ -51903,7 +51988,7 @@
             "DristoforColumb"
           ],
           "status": "working",
-          "notes": "In-game Anti-Aliasing off for DLAA/FSR/XeSS.\nLarge Address Aware patch recommended.",
+          "notes": "In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x.\nLarge Address Aware patch recommended.",
           "links": {
             "nexus": "https://www.nexusmods.com/metalgearrisingrevengeance/mods/1195",
             "other": []
@@ -51985,7 +52070,7 @@
             "DristoforColumb"
           ],
           "status": "working",
-          "notes": "In-game Anti-Aliasing off for DLAA/FSR/XeSS.",
+          "notes": "In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x.",
           "links": {
             "nexus": "https://www.nexusmods.com/mirrorsedge/mods/41",
             "other": []
@@ -52098,8 +52183,8 @@
           "authors": [
             "DristoforColumb"
           ],
-          "status": "working",
-          "notes": "Large Address Aware patch required.\nIn-game Anti-Aliasing on for the Luma MSAA.",
+          "status": "in-progress",
+          "notes": "Large Address Aware patch required.\nIn-game Anti-Aliasing on for the Luma MSAA, off for DLAA/FSR/XeSS.",
           "links": {
             "discord": "https://discord.com/channels/1161035767917850784/1579524449210998794/1579524449210998794",
             "other": []
@@ -52116,7 +52201,7 @@
             "DristoforColumb"
           ],
           "status": "working",
-          "notes": "Ambient Occlusion Medium or High for XeGTAO.\nIn-game Anti-Aliasing off for DLAA/FSR/XeSS.",
+          "notes": "Ambient Occlusion Medium or High for XeGTAO.\nIn-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x.",
           "links": {
             "nexus": "https://www.nexusmods.com/saintsrow4/mods/107",
             "other": []
@@ -52133,7 +52218,7 @@
             "DristoforColumb"
           ],
           "status": "working",
-          "notes": "Ambient Occlusion Medium or High for XeGTAO.\nIn-game Anti-Aliasing off for DLAA/FSR/XeSS.",
+          "notes": "Ambient Occlusion Medium or High for XeGTAO.\nIn-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x.",
           "links": {
             "nexus": "https://www.nexusmods.com/saintsrowgatoutofhell/mods/8",
             "other": []
@@ -52150,7 +52235,7 @@
             "DristoforColumb"
           ],
           "status": "working",
-          "notes": "DirectX 11 mode.\nAmbient Occlusion Medium or High for XeGTAO.\nIn-game Anti-Aliasing off for DLAA/FSR/XeSS.",
+          "notes": "DirectX 11 mode.\nAmbient Occlusion Medium or High for XeGTAO.\nIn-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x.",
           "links": {
             "nexus": "https://www.nexusmods.com/saintsrow3/mods/60",
             "other": []
@@ -52215,6 +52300,7 @@
             "DristoforColumb"
           ],
           "status": "working",
+          "notes": "Enable SSAO for XeGTAO.",
           "links": {
             "nexus": "https://www.nexusmods.com/witcher2/mods/1180",
             "other": []
@@ -52323,6 +52409,57 @@
           "requiresDgVoodoo": false,
           "dgVoodooVersions": [],
           "dgVoodooSetup": []
+        },
+        {
+          "id": "yakuza-3-remastered",
+          "name": "Yakuza 3 Remastered",
+          "authors": [
+            "DristoforColumb"
+          ],
+          "status": "in-progress",
+          "notes": "Enable Anti-Aliasing for SMAA.\nEnable SSAO for XeGTAO.",
+          "links": {
+            "discord": "https://discord.com/channels/1161035767917850784/1552324034618855525",
+            "other": []
+          },
+          "requiresDgVoodoo": false,
+          "dgVoodooVersions": [],
+          "dgVoodooSetup": [],
+          "featuresUrl": "https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection"
+        },
+        {
+          "id": "yakuza-4-remastered",
+          "name": "Yakuza 4 Remastered",
+          "authors": [
+            "DristoforColumb"
+          ],
+          "status": "in-progress",
+          "notes": "Enable Anti-Aliasing for SMAA.\nEnable SSAO for XeGTAO.",
+          "links": {
+            "discord": "https://discord.com/channels/1161035767917850784/1552324034618855525",
+            "other": []
+          },
+          "requiresDgVoodoo": false,
+          "dgVoodooVersions": [],
+          "dgVoodooSetup": [],
+          "featuresUrl": "https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection"
+        },
+        {
+          "id": "yakuza-5-remastered",
+          "name": "Yakuza 5 Remastered",
+          "authors": [
+            "DristoforColumb"
+          ],
+          "status": "in-progress",
+          "notes": "Enable Anti-Aliasing for SMAA.\nEnable SSAO for XeGTAO.",
+          "links": {
+            "discord": "https://discord.com/channels/1161035767917850784/1552324034618855525",
+            "other": []
+          },
+          "requiresDgVoodoo": false,
+          "dgVoodooVersions": [],
+          "dgVoodooSetup": [],
+          "featuresUrl": "https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection"
         },
         {
           "id": "batman-arkham-knight",
@@ -53849,5 +53986,5 @@
       ]
     }
   },
-  "generated": "2026-12-08T01:59:04Z"
+  "generated": "2026-12-08T18:23:53Z"
 }
