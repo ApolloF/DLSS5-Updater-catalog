@@ -3,7 +3,7 @@
   "repository": "ApolloF/DLSS5-Updater-catalog",
   "sections": {
     "renodx": {
-      "updated": "2026-12-25T13:45:01Z",
+      "updated": "2026-12-25T22:53:57Z",
       "sources": [
         {
           "url": "https://github.com/clshortfuse/renodx/releases/download/snapshot/games-index.json",
@@ -2933,8 +2933,8 @@
               "version": "2026-12-24-e85f0a4",
               "firstSeen": "2026-12-24T22:53:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6b2d7112-629000\"",
-              "lastModified": "Thu, 24 Dec 2026 19:22:58 GMT",
+              "etag": "\"6b2d7137-629000\"",
+              "lastModified": "Thu, 24 Dec 2026 19:23:35 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/e85f0a4399bc76bf-renodx-atelierryzadx.addon64",
               "history": [
@@ -3012,8 +3012,8 @@
               "version": "2026-12-13-3bd4607",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-25",
-              "etag": "\"6b1d3318-25e400\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:16 GMT",
+              "etag": "\"6b1d3316-25e400\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/3bd4607e0ef6f246-renodx-sophie1.addon64",
               "history": [
@@ -3179,8 +3179,8 @@
               "version": "2026-12-13-b8e5c4f",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-25",
-              "etag": "\"6b1d3316-268800\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:14 GMT",
+              "etag": "\"6b1d3317-268800\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/b8e5c4ff964acb33-renodx-yumia1.addon64",
               "history": [
@@ -4021,8 +4021,8 @@
               "version": "2026-12-13-76402a8",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-25",
-              "etag": "\"6b1d3315-25d400\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
+              "etag": "\"6b1d3313-25d400\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:11 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/76402a85d15d9d58-renodx-BerserkBotH.addon64",
               "history": [
@@ -7055,9 +7055,9 @@
               "size": 2156032,
               "version": "2026-12-24-cd5ad16",
               "firstSeen": "2026-12-24T13:51:39Z",
-              "verified": "2026-12-24",
-              "etag": "\"6b2ce183-20e600\"",
-              "lastModified": "Thu, 24 Dec 2026 09:10:27 GMT",
+              "verified": "2026-12-25",
+              "etag": "\"6b2ce135-20e600\"",
+              "lastModified": "Thu, 24 Dec 2026 09:09:09 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/cd5ad161da86b6c8-renodx-daysgone.addon64",
               "history": [
@@ -8809,8 +8809,8 @@
               "version": "2026-12-24-d8c48c3",
               "firstSeen": "2026-12-24T13:51:39Z",
               "verified": "2026-12-25",
-              "etag": "\"6b2ce138-279000\"",
-              "lastModified": "Thu, 24 Dec 2026 09:09:12 GMT",
+              "etag": "\"6b2ce183-279000\"",
+              "lastModified": "Thu, 24 Dec 2026 09:10:27 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/d8c48c3098c4c0e7-renodx-dragonsdogma2.addon64",
               "history": [
@@ -11210,8 +11210,8 @@
               "version": "2026-12-24-257ade4",
               "firstSeen": "2026-12-24T13:51:39Z",
               "verified": "2026-12-25",
-              "etag": "\"6b2ce139-2b4e00\"",
-              "lastModified": "Thu, 24 Dec 2026 09:09:13 GMT",
+              "etag": "\"6b2ce135-2b4e00\"",
+              "lastModified": "Thu, 24 Dec 2026 09:09:09 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/257ade4f8989c7a1-renodx-forzahorizon6.addon64",
               "history": [
@@ -11474,8 +11474,8 @@
               "version": "2026-11-02-49d6423",
               "firstSeen": "2026-11-02T15:50:41Z",
               "verified": "2026-12-25",
-              "etag": "\"6ae887e9-2b4600\"",
-              "lastModified": "Mon, 02 Nov 2026 12:54:01 GMT",
+              "etag": "\"6ae887e6-2b4600\"",
+              "lastModified": "Mon, 02 Nov 2026 12:53:58 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-11/49d6423d149acd35-renodx-gotsushima.addon64",
               "history": [
@@ -13175,8 +13175,8 @@
               "version": "2026-12-24-a1428c3",
               "firstSeen": "2026-12-24T13:51:39Z",
               "verified": "2026-12-25",
-              "etag": "\"6b2ce184-33a600\"",
-              "lastModified": "Thu, 24 Dec 2026 09:10:28 GMT",
+              "etag": "\"6b2ce135-33a600\"",
+              "lastModified": "Thu, 24 Dec 2026 09:09:09 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/a1428c3ad3b4e9c6-renodx-helldivers2.addon64",
               "history": [
@@ -14854,8 +14854,8 @@
               "version": "2026-10-21-981cd8e",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b3-280c00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b1-280c00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/981cd8e6908c2a9c-renodx-legohpc.addon64",
               "history": []
@@ -15744,8 +15744,8 @@
               "version": "2026-10-21-9cdf896",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b3-26a400\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b1-26a400\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/9cdf8966f6d53c69-renodx-mk8.addon64",
               "history": []
@@ -16568,8 +16568,8 @@
               "version": "2026-12-24-2e7dd4f",
               "firstSeen": "2026-12-24T13:51:39Z",
               "verified": "2026-12-25",
-              "etag": "\"6b2ce184-6a6e00\"",
-              "lastModified": "Thu, 24 Dec 2026 09:10:28 GMT",
+              "etag": "\"6b2ce136-6a6e00\"",
+              "lastModified": "Thu, 24 Dec 2026 09:09:10 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/2e7dd4f54bed17c6-renodx-metroexodus.addon64",
               "history": [
@@ -16826,8 +16826,8 @@
               "version": "2026-10-21-9fd338d",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b3-27be00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b1-27be00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/9fd338d56e1a2d8d-renodx-metroidprime.addon64",
               "history": []
@@ -16987,8 +16987,8 @@
               "version": "2026-10-21-9eb522e",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b2-268e00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "etag": "\"6ac0e4b1-268e00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/9eb522e5066e82a5-renodx-mhgu.addon64",
               "history": []
@@ -17528,8 +17528,8 @@
               "version": "2026-10-21-8a22097",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6abc1289-230c00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
+              "etag": "\"6abc1288-230c00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/8a22097869d7dfff-renodx-nierreplicant.addon64",
               "history": []
@@ -17557,8 +17557,8 @@
               "version": "2026-12-13-879c8e0",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-25",
-              "etag": "\"6b1d3315-262000\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
+              "etag": "\"6b1d3317-262000\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/879c8e0e42dd1871-renodx-nightsofazure1.addon64",
               "history": [
@@ -19061,8 +19061,8 @@
               "version": "2026-12-13-a519139",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-25",
-              "etag": "\"6b1d3317-29f200\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:15 GMT",
+              "etag": "\"6b1d3315-29f200\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/a519139aece1f238-renodx-pathfinder2wotr.addon64",
               "history": [
@@ -20974,8 +20974,8 @@
               "version": "2026-10-21-a584be1",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6abc1288-258800\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
+              "etag": "\"6abc1289-258800\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/a584be15610172e5-renodx-rotsp.addon64",
               "history": []
@@ -21007,8 +21007,8 @@
               "version": "2026-12-13-81ecab8",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-25",
-              "etag": "\"6b1d3315-27f400\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
+              "etag": "\"6b1d3318-27f400\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:16 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/81ecab8559ff2858-renodx-riseofronin.addon64",
               "history": [
@@ -21977,8 +21977,8 @@
               "version": "2026-10-21-dd9a6be",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6abc1289-24b200\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
+              "etag": "\"6abc1288-24b200\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/dd9a6be1bab936d1-renodx-shadowgambit.addon64",
               "history": []
@@ -22462,8 +22462,8 @@
               "version": "2026-12-13-ae19e4d",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-25",
-              "etag": "\"6b1d3316-340400\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:14 GMT",
+              "etag": "\"6b1d3315-340400\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/ae19e4d762f25310-renodx-smt5.addon64",
               "history": [
@@ -23361,9 +23361,9 @@
               "size": 2227200,
               "version": "2026-10-21-b546e4a",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-24",
-              "etag": "\"6abc1289-21fc00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
+              "verified": "2026-12-25",
+              "etag": "\"6abc128a-21fc00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/b546e4ad0eef8ec3-renodx-sonicunleashedrecomp.addon64",
               "history": []
@@ -23677,8 +23677,8 @@
               "version": "2026-10-21-964a2e9",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b4-275000\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:16 GMT",
+              "etag": "\"6ac0e4b2-275000\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/964a2e97828c20ec-renodx-splatoon.addon64",
               "history": []
@@ -23710,8 +23710,8 @@
               "version": "2026-10-21-9345234",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b3-2d6000\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b2-2d6000\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/93452345af06d1cf-renodx-splatoon2.addon64",
               "history": []
@@ -23743,8 +23743,8 @@
               "version": "2026-10-21-8efd95c",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b3-28de00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b4-28de00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:16 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/8efd95c6d9472165-renodx-splatoon3.addon64",
               "history": []
@@ -24546,8 +24546,8 @@
               "version": "2026-10-21-7dc8a1e",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b2-2b2200\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "etag": "\"6ac0e4b3-2b2200\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/7dc8a1e0f6d7b4c3-renodx-supermario3dworld.addon64",
               "history": []
@@ -25324,8 +25324,8 @@
               "version": "2026-12-03-2077cf6",
               "firstSeen": "2026-12-03T07:18:04Z",
               "verified": "2026-12-25",
-              "etag": "\"6b0fa24a-340400\"",
-              "lastModified": "Wed, 02 Dec 2026 04:44:58 GMT",
+              "etag": "\"6b0fa248-340400\"",
+              "lastModified": "Wed, 02 Dec 2026 04:44:56 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/2077cf6c2b7fd28a-renodx-callistoprotocol.addon64",
               "history": [
@@ -25761,9 +25761,9 @@
               "size": 2842624,
               "version": "2026-12-13-4366812",
               "firstSeen": "2026-12-13T04:25:13Z",
-              "verified": "2026-12-24",
-              "etag": "\"6b1d3313-2b6000\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:11 GMT",
+              "verified": "2026-12-25",
+              "etag": "\"6b1d3315-2b6000\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/43668120f4e3d3d1-renodx-bersekerKhazan.addon64",
               "history": [
@@ -26295,8 +26295,8 @@
               "version": "2026-10-21-160dd57",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b0-2aa600\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:12 GMT",
+              "etag": "\"6ac0e4b2-2aa600\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/160dd578ad65a8e1-renodx-botw.addon64",
               "history": []
@@ -26371,8 +26371,8 @@
               "version": "2026-10-21-d322d3e",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b5-29cc00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:17 GMT",
+              "etag": "\"6ac0e4b3-29cc00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/d322d3e2abc84e6c-renodx-totk.addon64",
               "history": []
@@ -27148,8 +27148,8 @@
               "version": "2026-12-24-d24fdc4",
               "firstSeen": "2026-12-24T22:53:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6b2d7115-26f200\"",
-              "lastModified": "Thu, 24 Dec 2026 19:23:01 GMT",
+              "etag": "\"6b2d7139-26f200\"",
+              "lastModified": "Thu, 24 Dec 2026 19:23:37 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/d24fdc41e69e22d1-renodx-terraria-tml.addon64",
               "history": [
@@ -28356,9 +28356,9 @@
               "size": 2308096,
               "version": "2026-10-21-ec7e155",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-22",
-              "etag": "\"6abc128a-233800\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
+              "verified": "2026-12-25",
+              "etag": "\"6abc1289-233800\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/ec7e155fc413945e-renodx-wolong.addon64",
               "history": []
@@ -28732,8 +28732,8 @@
               "version": "2026-10-21-c32aaee",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6999a1c8-141000\"",
-              "lastModified": "Sat, 21 Feb 2026 12:15:04 GMT",
+              "etag": "\"6999a1c7-141000\"",
+              "lastModified": "Sat, 21 Feb 2026 12:15:03 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/c32aaee51f894864-renodx-xcom2.addon64",
               "history": []
@@ -28794,8 +28794,8 @@
               "version": "2026-10-21-38a37de",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6ac0e4b2-267600\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "etag": "\"6ac0e4b3-267600\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/38a37de1048e6d6b-renodx-xbcx.addon64",
               "history": []
@@ -28914,8 +28914,8 @@
               "version": "2026-10-21-f30df27",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-25",
-              "etag": "\"6abc128b-802800\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:31 GMT",
+              "etag": "\"6abc128a-802800\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/f30df2789583bb9c-renodx-yakuza0.addon64",
               "history": []
@@ -36555,7 +36555,7 @@
       ]
     },
     "frameLimiters": {
-      "updated": "2026-12-25T05:59:02Z",
+      "updated": "2026-12-25T22:53:57Z",
       "sources": [
         {
           "url": "https://api.github.com/repos/RankFTW/ReLimiter/releases/latest",
@@ -36887,16 +36887,22 @@
               "name": "zzz_display_commander.addon64",
               "arch": "x64",
               "url": "https://github.com/pmnoxx/display-commander/releases/download/latest/zzz_display_commander.addon64",
-              "sha256": "865a8f92918becdd5c1e4ea0bd54cbe87e6e398cdecd3eeb9de43a901fcfe355",
-              "size": 2357760,
-              "version": "2026-12-25-865a8f9",
-              "firstSeen": "2026-12-25T05:59:02Z",
+              "sha256": "a777e8ca60f46b1b79d77c40e6a10351dcfff831f7884c9a04e094cbb076268b",
+              "size": 2362880,
+              "version": "2026-12-25-a777e8c",
+              "firstSeen": "2026-12-25T22:53:57Z",
               "verified": "2026-12-25",
-              "etag": "\"0x8DF6249959E8003\"",
-              "lastModified": "Fri, 25 Dec 2026 05:40:29 GMT",
+              "etag": "\"0x8DF62CF20275A1C\"",
+              "lastModified": "Fri, 25 Dec 2026 21:36:24 GMT",
               "license": "AGPL-3.0",
               "mod": "display-commander",
               "history": [
+                {
+                  "version": "2026-12-25-865a8f9",
+                  "sha256": "865a8f92918becdd5c1e4ea0bd54cbe87e6e398cdecd3eeb9de43a901fcfe355",
+                  "size": 2357760,
+                  "firstSeen": "2026-12-25T05:59:02Z"
+                },
                 {
                   "version": "2026-12-22-e1e22c3",
                   "sha256": "e1e22c3f1b0f9d1fb72da636e24bd26caa54860b83bc25e406a48bbba8ac6300",
@@ -37010,12 +37016,6 @@
                   "sha256": "00c43a3a0403ca5c6d52640abd2ff0dd01283bf14d23ac79b0b469477b34bcc1",
                   "size": 1504768,
                   "firstSeen": "2026-11-06T06:43:45Z"
-                },
-                {
-                  "version": "2026-11-05-220ca81",
-                  "sha256": "220ca81f7f289d6a5b102dce8a1ded7192630d4bfca0d974d9f34d64631abd7f",
-                  "size": 1502208,
-                  "firstSeen": "2026-11-05T19:56:34Z"
                 }
               ]
             },
@@ -37023,16 +37023,22 @@
               "name": "zzz_display_commander.addon32",
               "arch": "x86",
               "url": "https://github.com/pmnoxx/display-commander/releases/download/latest/zzz_display_commander.addon32",
-              "sha256": "1aa6708c672c0f3182d4ec4dbb8c2b2cbd339812a66f86e36dbc90b184e87a37",
-              "size": 2072576,
-              "version": "2026-12-25-1aa6708",
-              "firstSeen": "2026-12-25T05:59:02Z",
+              "sha256": "e4449fc64f554d50e6e0706184b015a9515dda338eb166306ca7139938fdd5ce",
+              "size": 2076160,
+              "version": "2026-12-25-e4449fc",
+              "firstSeen": "2026-12-25T22:53:57Z",
               "verified": "2026-12-25",
-              "etag": "\"0x8DF624996329E56\"",
-              "lastModified": "Fri, 25 Dec 2026 05:40:30 GMT",
+              "etag": "\"0x8DF62CF20C8FB48\"",
+              "lastModified": "Fri, 25 Dec 2026 21:36:25 GMT",
               "license": "AGPL-3.0",
               "mod": "display-commander",
               "history": [
+                {
+                  "version": "2026-12-25-1aa6708",
+                  "sha256": "1aa6708c672c0f3182d4ec4dbb8c2b2cbd339812a66f86e36dbc90b184e87a37",
+                  "size": 2072576,
+                  "firstSeen": "2026-12-25T05:59:02Z"
+                },
                 {
                   "version": "2026-12-22-fba9fac",
                   "sha256": "fba9facb17f2984daa7f125146be8833bf38aeeaf307f76e4e9a418ff0f7d48b",
@@ -37146,12 +37152,6 @@
                   "sha256": "2f5ae41b2fff2d41ad190c53a117d7640d9b057b990571cb2a35a1e3353a72bb",
                   "size": 1227264,
                   "firstSeen": "2026-11-06T06:43:45Z"
-                },
-                {
-                  "version": "2026-11-05-3889c62",
-                  "sha256": "3889c629f0eeeae70e6038e6b913bcaa5fd2b4a277902c90056898cd90989846",
-                  "size": 1226240,
-                  "firstSeen": "2026-11-05T19:56:34Z"
                 }
               ]
             }
@@ -37160,7 +37160,7 @@
       ]
     },
     "optiscalerCompat": {
-      "updated": "2026-12-23T22:55:32Z",
+      "updated": "2026-12-25T22:53:57Z",
       "source": "https://raw.githubusercontent.com/wiki/optiscaler/OptiScaler/Compatibility-List.md",
       "hudfixSource": "https://raw.githubusercontent.com/wiki/optiscaler/OptiScaler/Hudfix-incompatible.md",
       "games": [
@@ -39419,7 +39419,7 @@
             "FSR3.1",
             "XeSS"
           ],
-          "optiPatcher": false,
+          "optiPatcher": true,
           "notes": "Might require enabling Non-Linear PQ Input for better image quality with FSR4."
         },
         {
@@ -44223,7 +44223,7 @@
             "FSR3.1",
             "XeSS"
           ],
-          "optiPatcher": false
+          "optiPatcher": true
         },
         {
           "name": "Yet Another Zombie Survivors",
@@ -44787,6 +44787,896 @@
           ],
           "optiPatcher": false,
           "notes": "In-game: AA TXAA 6X, check PCGW entry to remove 62fps cap"
+        },
+        {
+          "name": "1000xRESIST",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 |"
+        },
+        {
+          "name": "Against the Storm",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Force TAA on. Reflex option works."
+        },
+        {
+          "name": "Atelier Resleriana RW",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "-"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | - | Reported working by a contributor. Needs 0.5.2"
+        },
+        {
+          "name": "ATLYSS",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | The game's MSAA is switched off while it runs"
+        },
+        {
+          "name": "Art of Rally",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 |"
+        },
+        {
+          "name": "BALL x PIT",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | _**UI ghosts when moving**_, Reflex works"
+        },
+        {
+          "name": "Bendy and the Dark Revival",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Hudless and Reflex work"
+        },
+        {
+          "name": "Between Horizons",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Using upscaling seems to alter the white lines effect on the blue holograms in the background."
+        },
+        {
+          "name": "Between Horizons (demo)",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Turn `ObjectMotion` on too (experimental): characters get their own motion as a whole, their walk animation none. Holograms' motion (`LateDepth`) is on by default, their flicker gets none. Needs 0.5.2"
+        },
+        {
+          "name": "Blue Prince",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | No Hudless: the game colour-grades the screen after drawing its UI"
+        },
+        {
+          "name": "Castlevania: Belmont's Curse",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11, DX12 |"
+        },
+        {
+          "name": "Cities: Skylines II",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "DLSS | DX11 | No TAA option; for native-resolution AA set OptiScaler's upscale ratio to 1.0"
+        },
+        {
+          "name": "COCOON",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | The game's MSAA is switched off while it runs. Things that move on their own (the player, creatures) can smear; `ObjectMotion` (optional, experimental) gives them their own motion (as a whole)"
+        },
+        {
+          "name": "Contraband Police",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Hudless and Reflex work"
+        },
+        {
+          "name": "Cult of the Lamb",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | See-through object outlines flicker; turning `JitterTransparents` off may help, Reflex works"
+        },
+        {
+          "name": "Darkest Dungeon II",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes (check notes)"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA, Force TAA | DX11 | The carriage's dust can show in the wrong place. TAA in fights: fix being tested"
+        },
+        {
+          "name": "Death's Door",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | In-Game ANTI ALIASING option must be enabled. Reflex option works"
+        },
+        {
+          "name": "Death Must Die",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Player report. Things that move on their own can smear (camera motion only). Needs 0.5.2"
+        },
+        {
+          "name": "Deep Rock Survivor",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes (check notes)"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | Upscaling works, but the UI goes through the upscaler too and moves with the camera: keep the render scale at 1.0 for now"
+        },
+        {
+          "name": "Dinkum",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Fine after the intro; during the intro's zeppelin flight FSR 3.1 shows dark blocks around its moving shadow. Reflex and Hudless work"
+        },
+        {
+          "name": "Dungeons of Hinterberg",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 |"
+        },
+        {
+          "name": "Egging On",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 |"
+        },
+        {
+          "name": "Echoes of Mystralia",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Upscaling hasn't been tried. The game's MSAA is switched off while it runs. Needs 0.5.2"
+        },
+        {
+          "name": "FAR: Changing Tides",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
+        },
+        {
+          "name": "Frontier Hunter",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | The game's own TAA (CTAA) and MSAA are switched off while it runs. Needs 0.5.2"
+        },
+        {
+          "name": "GTFO",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | Reflex works; upscaling not tried yet"
+        },
+        {
+          "name": "Hell Clock",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 |"
+        },
+        {
+          "name": "Hollow Knight: Silksong",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
+        },
+        {
+          "name": "House Flipper 2",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "DLSS, TAA | DX11 | The game's own DLSS option actually runs FSR 3; with the bridge you get the upscaler picked in OptiScaler"
+        },
+        {
+          "name": "Into the Dead: Our Darkest Days",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "DLSS | DX11, DX12 |"
+        },
+        {
+          "name": "Iron Harvest",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
+        },
+        {
+          "name": "Kerbal Space Program",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | The game's MSAA is switched off while it runs. With the Scatterer mod, Scatterer's own TAA and SMAA are switched off while the bridge runs; its settings file isn't changed"
+        },
+        {
+          "name": "LEGO Builder's Journey",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "DLSS, TAA | DX12 | The game's FSR option is FSR 1 and isn't taken over"
+        },
+        {
+          "name": "Life is Strange: Before the Storm Remastered",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 |"
+        },
+        {
+          "name": "Lost in Random: The Eternal Die",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | - | For upscaling, lower the game's render scale. Reported working by a player (FSR 4, render scale 0.75)."
+        },
+        {
+          "name": "Megabonk",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
+        },
+        {
+          "name": "NEBULOUS: Fleet Command (demo)",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | Reflex and Hudless work. The game itself doesn't start on DX12"
+        },
+        {
+          "name": "Neptunia Riders VS Dogoos",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Reflex works"
+        },
+        {
+          "name": "Nine Sols",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
+        },
+        {
+          "name": "Nunholy",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | - |"
+        },
+        {
+          "name": "Neon White",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Force TAA and `ObjectMotion` are on by default: the bridge draws motion vectors for moving objects itself (experimental; characters move as a whole, limb animation still relies on camera MVs). Reflex works"
+        },
+        {
+          "name": "Nuclear Option",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | No hudless"
+        },
+        {
+          "name": "Occupy Mars: The Game",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | Reported working by a player, also with frame generation"
+        },
+        {
+          "name": "Outer Wilds",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | NPCs, foliage and particles can smear. `ObjectMotion` (optional, experimental) gives walking NPCs and other moving objects their own motion (as a whole: animation in place still relies on camera MVs). Reflex works"
+        },
+        {
+          "name": "Outward: Definitive Edition",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | The game's render scale only stretches the image. Hudless works at full render scale only"
+        },
+        {
+          "name": "Oxygen Not Included",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Works, but not recommended due to artstyle changes, Reflex works"
+        },
+        {
+          "name": "PEAK",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "STP, TAA with Force TAA | DX11, DX12, Vulkan |"
+        },
+        {
+          "name": "Pools",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "DLSS, FSR, TAA | DX11 |"
+        },
+        {
+          "name": "POSTAL: Brain Damaged",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Relies on Camera MVs due to old engine version (ML upscalers deal with it), Force TAA and `ObjectMotion` are on by default: enemies and other moving things get their own motion instead of smearing, Reflex works"
+        },
+        {
+          "name": "Prince of Persia: The Lost Crown",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Relies on Camera MVs due to old engine version (ML upscalers deal with it), Reflex works"
+        },
+        {
+          "name": "Prodeus",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Some MV blob issue. Reflex works"
+        },
+        {
+          "name": "Project Warlock II",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
+        },
+        {
+          "name": "Punishing: Gray Raven",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Newer stages have the game's own TAA (keep its anti-aliasing on), the rest needs Force TAA. `ObjectMotion` (optional) gives characters their own motion, as a whole; without it, camera motion only. Stages the game renders at 1.4x the output's resolution run at 1x (`LimitRenderScale`); the lobby stays at 1.33x. Reflex works. Online game with an anti-cheat (ACE): use at your own risk"
+        },
+        {
+          "name": "Raft",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
+        },
+        {
+          "name": "Realm of Ink",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Player report. Needs 0.5.2"
+        },
+        {
+          "name": "R.E.P.O.",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11, DX12 | The image is darker with TAA on (the game's own TAA does the same). No Hudless"
+        },
+        {
+          "name": "REPLACED",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Things that move on their own can smear (camera MVs only, as in the game's own TAA); `ObjectMotion` (optional, experimental) gives moving characters and objects their own motion as a whole, animation in place still gets none. Hudless works. Needs 0.5.2"
+        },
+        {
+          "name": "Risk of Rain 2",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 |"
+        },
+        {
+          "name": "Rogue Legacy 2",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Works, but not recommended due to artstyle changes"
+        },
+        {
+          "name": "Shape of Dreams",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Turn the game's dynamic resolution off: it switches TAA off while it scales"
+        },
+        {
+          "name": "shapez 2",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11, DX12, Vulkan | The bridge repairs the game's motion data. Still smearing: the hub's centre portal, the trains' coloured panels and the belts' moving surface. The UI renders at the lower resolution when upscaling"
+        },
+        {
+          "name": "Slime Rancher",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 |"
+        },
+        {
+          "name": "Sons of the Forest",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "DLSS or TAA | DX11 | The game's FSR 3 option isn't taken over. Hudless works"
+        },
+        {
+          "name": "Soulstone Survivors",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 |"
+        },
+        {
+          "name": "Stick it to the Stickman",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Works, but stutters during transitions (lots of camera hooks), Reflex works"
+        },
+        {
+          "name": "Subnautica",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Requires `Camera motion vectors...` & `Object motion over...`"
+        },
+        {
+          "name": "Subnautica: Below Zero",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Requires `Camera motion vectors...` & `Object motion over...`"
+        },
+        {
+          "name": "SULFUR",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex and Hudless work"
+        },
+        {
+          "name": "SWORN",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 |"
+        },
+        {
+          "name": "Synthetik 2",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 |"
+        },
+        {
+          "name": "The Last Hero of Nostalgaia",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Force TAA on required. Reflex option works."
+        },
+        {
+          "name": "The Long Dark",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | The game hands over poor depth information, which limits quality. Hudless works"
+        },
+        {
+          "name": "The Planet Crafter",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | The game's MSAA is switched off while it runs. Hudless works"
+        },
+        {
+          "name": "The Rogue Prince of Persia",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
+        },
+        {
+          "name": "The Stanley Parable: Ultra Deluxe",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
+        },
+        {
+          "name": "Timberborn",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | The game itself doesn't run on DX12"
+        },
+        {
+          "name": "Tormented Souls",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | DLSS failed to start before 0.5.2"
+        },
+        {
+          "name": "Touhou Dystopian",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11, DX12 |"
+        },
+        {
+          "name": "TUNIC",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Uses orthogonal camera which makes the depth act weird (FSR kinda deals with it, but XeSS and DLSS might have issues). Reflex works"
+        },
+        {
+          "name": "Turbo Overkill",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Game has TAA (also works with Force TAA). Debug view has some weirdness, but seems to work otherwise. Reflex works"
+        },
+        {
+          "name": "VED",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "-"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 | Reported working by a player. Needs 0.5.2"
+        },
+        {
+          "name": "Untitled Goose Game",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 |"
+        },
+        {
+          "name": "ULTRA KILL",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Force TAA | DX11 |"
+        },
+        {
+          "name": "V Rising",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | The game's DLSS isn't included in its build. `Fsr1ToTaau` (experimental) upscales but blurs the game's edge effects. Reflex works"
+        },
+        {
+          "name": "Valheim",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11, DX12, Vulkan | The game's own render scale isn't taken over. Hudless needs that render scale off"
+        },
+        {
+          "name": "Viscerafest",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA | DX11 | Game has TAA (also works with Force TAA). Hudless works"
+        },
+        {
+          "name": "Warhammer 40,000: Rogue Trader",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "Yes"
+          ],
+          "optiPatcher": false,
+          "notes": "TAA (with FSR 1) | DX11 | The bridge replaces the game's FSR 1 upscale. For upscaling, the game's FSR option quality sets the render scale. While upscaling, selection highlights are drawn before post-processing. Hudless has no UI, but its colours differ slightly from the final frame: the game colour-grades the whole screen again after drawing its UI. Reflex works"
+        },
+        {
+          "name": "Wasteland 3",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Use in-game TAA, using Force TAA makes the UI ghost, Reflex works"
+        },
+        {
+          "name": "Windblown",
+          "list": "lumaUe",
+          "compat": "working",
+          "inputs": [
+            "DLAA only"
+          ],
+          "optiPatcher": false,
+          "notes": "Automatic | DX11 | Reflex works"
         }
       ],
       "hudfixIncompatible": [
@@ -57450,5 +58340,5 @@
       ]
     }
   },
-  "generated": "2026-12-25T13:45:01Z"
+  "generated": "2026-12-25T22:53:57Z"
 }
