@@ -3,7 +3,7 @@
   "repository": "ApolloF/DLSS5-Updater-catalog",
   "sections": {
     "renodx": {
-      "updated": "2026-12-28T06:29:46Z",
+      "updated": "2026-12-28T22:27:27Z",
       "sources": [
         {
           "url": "https://github.com/clshortfuse/renodx/releases/download/snapshot/games-index.json",
@@ -142,8 +142,8 @@
               "version": "2026-12-13-6fd4a8f",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-28",
-              "etag": "\"6b1d3319-3e2ac00\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:17 GMT",
+              "etag": "\"6b1d3316-3e2ac00\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/6fd4a8fc6214361e-renodx-ue-extended.addon64",
               "history": [
@@ -2592,9 +2592,9 @@
               "size": 2568192,
               "version": "2026-12-13-9af56a4",
               "firstSeen": "2026-12-13T04:25:13Z",
-              "verified": "2026-12-27",
-              "etag": "\"6b1d3318-273000\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:16 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6b1d3315-273000\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/9af56a4980afeecc-renodx-ryza2.addon64",
               "history": [
@@ -2925,8 +2925,8 @@
               "version": "2026-10-21-a8b586c",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6abc128a-246c00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
+              "etag": "\"6abc1288-246c00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/a8b586cd9fecf337-renodx-ryza.addon64",
               "history": []
@@ -2954,8 +2954,8 @@
               "version": "2026-12-24-e85f0a4",
               "firstSeen": "2026-12-24T22:53:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6b2d7114-629000\"",
-              "lastModified": "Thu, 24 Dec 2026 19:23:00 GMT",
+              "etag": "\"6b2d7137-629000\"",
+              "lastModified": "Thu, 24 Dec 2026 19:23:35 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/e85f0a4399bc76bf-renodx-atelierryzadx.addon64",
               "history": [
@@ -3032,9 +3032,9 @@
               "size": 2483200,
               "version": "2026-12-13-3bd4607",
               "firstSeen": "2026-12-13T04:25:13Z",
-              "verified": "2026-12-27",
-              "etag": "\"6b1d3318-25e400\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:16 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6b1d3315-25e400\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/3bd4607e0ef6f246-renodx-sophie1.addon64",
               "history": [
@@ -3199,9 +3199,9 @@
               "size": 2525184,
               "version": "2026-12-13-b8e5c4f",
               "firstSeen": "2026-12-13T04:25:13Z",
-              "verified": "2026-12-27",
-              "etag": "\"6b1d3316-268800\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:14 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6b1d3319-268800\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:17 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/b8e5c4ff964acb33-renodx-yumia1.addon64",
               "history": [
@@ -4042,8 +4042,8 @@
               "version": "2026-12-13-76402a8",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-28",
-              "etag": "\"6b1d3313-25d400\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:11 GMT",
+              "etag": "\"6b1d3315-25d400\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/76402a85d15d9d58-renodx-BerserkBotH.addon64",
               "history": [
@@ -4652,8 +4652,8 @@
               "version": "2026-10-21-25b928d",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6999a1c6-c8a00\"",
-              "lastModified": "Sat, 21 Feb 2026 12:15:02 GMT",
+              "etag": "\"6999a1c7-c8a00\"",
+              "lastModified": "Sat, 21 Feb 2026 12:15:03 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/25b928d52299169e-renodx-black-desert-online.addon64",
               "history": []
@@ -7072,16 +7072,23 @@
               "name": "renodx-daysgone.addon64",
               "arch": "x64",
               "url": "https://oopydoopy.github.io/renodx/renodx-daysgone.addon64",
-              "sha256": "6f40b5f7926cfffb546d2cebdcce52c1ce51087e979d176cf015fcbcb64272af",
+              "sha256": "492fe711a8a7336087d3cd88913cfdae72c18e17dc8d6cefd0f04ff3e86d54f7",
               "size": 2156032,
-              "version": "2026-12-26-6f40b5f",
-              "firstSeen": "2026-12-26T13:00:45Z",
+              "version": "2026-12-28-492fe71",
+              "firstSeen": "2026-12-28T22:27:27Z",
               "verified": "2026-12-28",
-              "etag": "\"6b2f61bb-20e600\"",
-              "lastModified": "Sat, 26 Dec 2026 06:42:03 GMT",
+              "etag": "\"6b324280-20e600\"",
+              "lastModified": "Mon, 28 Dec 2026 11:05:36 GMT",
               "license": "MIT",
-              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/6f40b5f7926cfffb-renodx-daysgone.addon64",
+              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/492fe711a8a73360-renodx-daysgone.addon64",
               "history": [
+                {
+                  "version": "2026-12-26-6f40b5f",
+                  "sha256": "6f40b5f7926cfffb546d2cebdcce52c1ce51087e979d176cf015fcbcb64272af",
+                  "size": 2156032,
+                  "firstSeen": "2026-12-26T13:00:45Z",
+                  "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/6f40b5f7926cfffb-renodx-daysgone.addon64"
+                },
                 {
                   "version": "2026-12-24-cd5ad16",
                   "sha256": "cd5ad161da86b6c8fa18f8e0100d9adc92171cee819a6dd453fcb1c977d9e739",
@@ -8874,16 +8881,23 @@
               "name": "renodx-dragonsdogma2.addon64",
               "arch": "x64",
               "url": "https://oopydoopy.github.io/renodx/renodx-dragonsdogma2.addon64",
-              "sha256": "070d553afa5208be0441fc7a335f62d58f978a08bd92a563f3cbb97df7d3942d",
+              "sha256": "d64fab2b0d828d61dd5f6cb663aa1f46be0dbf8bd67be6f26ecfb2647440d5bd",
               "size": 2592768,
-              "version": "2026-12-26-070d553",
-              "firstSeen": "2026-12-26T13:00:45Z",
-              "verified": "2026-12-27",
-              "etag": "\"6b2f61bb-279000\"",
-              "lastModified": "Sat, 26 Dec 2026 06:42:03 GMT",
+              "version": "2026-12-28-d64fab2",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"6b324281-279000\"",
+              "lastModified": "Mon, 28 Dec 2026 11:05:37 GMT",
               "license": "MIT",
-              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/070d553afa5208be-renodx-dragonsdogma2.addon64",
+              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/d64fab2b0d828d61-renodx-dragonsdogma2.addon64",
               "history": [
+                {
+                  "version": "2026-12-26-070d553",
+                  "sha256": "070d553afa5208be0441fc7a335f62d58f978a08bd92a563f3cbb97df7d3942d",
+                  "size": 2592768,
+                  "firstSeen": "2026-12-26T13:00:45Z",
+                  "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/070d553afa5208be-renodx-dragonsdogma2.addon64"
+                },
                 {
                   "version": "2026-12-24-d8c48c3",
                   "sha256": "d8c48c3098c4c0e7c62c56d96c811b50b9d21a5837d23ba7fd060868b4831089",
@@ -9628,8 +9642,8 @@
               "version": "2026-12-13-f9031da",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-28",
-              "etag": "\"6b1d3314-26a800\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:12 GMT",
+              "etag": "\"6b1d3316-26a800\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/f9031da63988a691-renodx-endermagnolia.addon64",
               "history": [
@@ -10733,8 +10747,8 @@
               "version": "2026-10-21-d3da9e7",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6abc1288-22ca00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
+              "etag": "\"6abc1287-22ca00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:27 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/d3da9e7fc06e4be2-renodx-fatesamurairemnant.addon64",
               "history": []
@@ -11303,16 +11317,23 @@
               "name": "renodx-forzahorizon6.addon64",
               "arch": "x64",
               "url": "https://oopydoopy.github.io/renodx/renodx-forzahorizon6.addon64",
-              "sha256": "8e7d26baa0c50314929fbc4e7d83055fd92ec967ff37836cd87e456ca0aa94b4",
-              "size": 2838016,
-              "version": "2026-12-26-8e7d26b",
-              "firstSeen": "2026-12-26T13:00:45Z",
+              "sha256": "75e414ca452b2ff09b14e3bc23767f83f39bc0232f7ee6349fcc393f4c5c8088",
+              "size": 2757120,
+              "version": "2026-12-28-75e414c",
+              "firstSeen": "2026-12-28T22:27:27Z",
               "verified": "2026-12-28",
-              "etag": "\"6b2f61bb-2b4e00\"",
-              "lastModified": "Sat, 26 Dec 2026 06:42:03 GMT",
+              "etag": "\"6b324281-2a1200\"",
+              "lastModified": "Mon, 28 Dec 2026 11:05:37 GMT",
               "license": "MIT",
-              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/8e7d26baa0c50314-renodx-forzahorizon6.addon64",
+              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/75e414ca452b2ff0-renodx-forzahorizon6.addon64",
               "history": [
+                {
+                  "version": "2026-12-26-8e7d26b",
+                  "sha256": "8e7d26baa0c50314929fbc4e7d83055fd92ec967ff37836cd87e456ca0aa94b4",
+                  "size": 2838016,
+                  "firstSeen": "2026-12-26T13:00:45Z",
+                  "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/8e7d26baa0c50314-renodx-forzahorizon6.addon64"
+                },
                 {
                   "version": "2026-12-24-257ade4",
                   "sha256": "257ade4f8989c7a1a78764a504fea3e4435cb2bff2ed910600d600647606be59",
@@ -11578,9 +11599,9 @@
               "size": 2835968,
               "version": "2026-11-02-49d6423",
               "firstSeen": "2026-11-02T15:50:41Z",
-              "verified": "2026-12-27",
-              "etag": "\"6ae887e9-2b4600\"",
-              "lastModified": "Mon, 02 Nov 2026 12:54:01 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6ae887e7-2b4600\"",
+              "lastModified": "Mon, 02 Nov 2026 12:53:59 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-11/49d6423d149acd35-renodx-gotsushima.addon64",
               "history": [
@@ -12623,8 +12644,8 @@
               "version": "2026-12-10-b128b8a",
               "firstSeen": "2026-12-10T22:41:30Z",
               "verified": "2026-12-28",
-              "etag": "\"6b1a17f1-4b4800\"",
-              "lastModified": "Thu, 10 Dec 2026 03:09:37 GMT",
+              "etag": "\"6b1a17ef-4b4800\"",
+              "lastModified": "Thu, 10 Dec 2026 03:09:35 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/b128b8a8d05228da-renodx-guildwars2.addon64",
               "history": [
@@ -13275,16 +13296,23 @@
               "name": "renodx-helldivers2.addon64",
               "arch": "x64",
               "url": "https://oopydoopy.github.io/renodx/renodx-helldivers2.addon64",
-              "sha256": "7cd7e3ceb01923322fa1ca0de0d60f3a770cc4836c2b4ce785248791931df520",
+              "sha256": "7109c300e328f37505f4595f07a2a3a2510c1a200b94eacda821b81f3a33a228",
               "size": 3384832,
-              "version": "2026-12-26-7cd7e3c",
-              "firstSeen": "2026-12-26T13:00:45Z",
-              "verified": "2026-12-27",
-              "etag": "\"6b2f61d1-33a600\"",
-              "lastModified": "Sat, 26 Dec 2026 06:42:25 GMT",
+              "version": "2026-12-28-7109c30",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"6b324251-33a600\"",
+              "lastModified": "Mon, 28 Dec 2026 11:04:49 GMT",
               "license": "MIT",
-              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/7cd7e3ceb0192332-renodx-helldivers2.addon64",
+              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/7109c300e328f375-renodx-helldivers2.addon64",
               "history": [
+                {
+                  "version": "2026-12-26-7cd7e3c",
+                  "sha256": "7cd7e3ceb01923322fa1ca0de0d60f3a770cc4836c2b4ce785248791931df520",
+                  "size": 3384832,
+                  "firstSeen": "2026-12-26T13:00:45Z",
+                  "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/7cd7e3ceb0192332-renodx-helldivers2.addon64"
+                },
                 {
                   "version": "2026-12-24-a1428c3",
                   "sha256": "a1428c3ad3b4e9c6a77967b84a548e7f0675cc05c520fc8486aba28f6143f336",
@@ -14966,8 +14994,8 @@
               "version": "2026-10-21-981cd8e",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6ac0e4b0-280c00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:12 GMT",
+              "etag": "\"6ac0e4b1-280c00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/981cd8e6908c2a9c-renodx-legohpc.addon64",
               "history": []
@@ -14998,9 +15026,9 @@
               "size": 1978880,
               "version": "2026-12-13-a1d6fce",
               "firstSeen": "2026-12-13T04:25:13Z",
-              "verified": "2026-12-27",
-              "etag": "\"6b1d3319-1e3200\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:17 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6b1d3316-1e3200\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/a1d6fce6ffaf33ab-renodx-yakuzapirates.addon64",
               "history": [
@@ -16675,16 +16703,23 @@
               "name": "renodx-metroexodus.addon64",
               "arch": "x64",
               "url": "https://oopydoopy.github.io/renodx/renodx-metroexodus.addon64",
-              "sha256": "d7518e3aecb9fdfc5f3f4a55ad5ab2388aca091becbe3db472fb1c1b4e170385",
+              "sha256": "50ae4b4ae0970b318f1f82671c94fdc14f269a9a52cb9e18bf3b92226340c1c9",
               "size": 6974976,
-              "version": "2026-12-26-d7518e3",
-              "firstSeen": "2026-12-26T13:00:45Z",
+              "version": "2026-12-28-50ae4b4",
+              "firstSeen": "2026-12-28T22:27:27Z",
               "verified": "2026-12-28",
-              "etag": "\"6b2f61f4-6a6e00\"",
-              "lastModified": "Sat, 26 Dec 2026 06:43:00 GMT",
+              "etag": "\"6b324281-6a6e00\"",
+              "lastModified": "Mon, 28 Dec 2026 11:05:37 GMT",
               "license": "MIT",
-              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/d7518e3aecb9fdfc-renodx-metroexodus.addon64",
+              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/50ae4b4ae0970b31-renodx-metroexodus.addon64",
               "history": [
+                {
+                  "version": "2026-12-26-d7518e3",
+                  "sha256": "d7518e3aecb9fdfc5f3f4a55ad5ab2388aca091becbe3db472fb1c1b4e170385",
+                  "size": 6974976,
+                  "firstSeen": "2026-12-26T13:00:45Z",
+                  "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/d7518e3aecb9fdfc-renodx-metroexodus.addon64"
+                },
                 {
                   "version": "2026-12-24-2e7dd4f",
                   "sha256": "2e7dd4f54bed17c697f4b3702182ea2dd7804dace7aca8df852eff663afc0dae",
@@ -16912,8 +16947,8 @@
               "version": "2026-10-21-04bc9fe",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6ac0e4b1-27a600\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
+              "etag": "\"6ac0e4b3-27a600\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/04bc9fee5e3b812e-renodx-metroiddread.addon64",
               "history": []
@@ -17106,8 +17141,8 @@
               "version": "2026-10-21-9eb522e",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6ac0e4b3-268e00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b2-268e00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/9eb522e5066e82a5-renodx-mhgu.addon64",
               "history": []
@@ -18280,9 +18315,9 @@
               "size": 2292224,
               "version": "2026-10-21-6492fe9",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-27",
-              "etag": "\"6abc1289-22fa00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6abc1288-22fa00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/6492fe9e62d90fdc-renodx-nioh2.addon64",
               "history": []
@@ -19180,8 +19215,8 @@
               "version": "2026-12-13-a519139",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-28",
-              "etag": "\"6b1d3317-29f200\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:15 GMT",
+              "etag": "\"6b1d3315-29f200\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/a519139aece1f238-renodx-pathfinder2wotr.addon64",
               "history": [
@@ -19876,9 +19911,9 @@
               "size": 2557952,
               "version": "2026-12-13-fd22ba3",
               "firstSeen": "2026-12-13T04:25:13Z",
-              "verified": "2026-12-27",
-              "etag": "\"6b1d3315-270800\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6b1d3317-270800\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/fd22ba3f2d2542f5-renodx-raidou.addon64",
               "history": [
@@ -21093,8 +21128,8 @@
               "version": "2026-10-21-a584be1",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6abc1288-258800\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
+              "etag": "\"6abc1289-258800\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/a584be15610172e5-renodx-rotsp.addon64",
               "history": []
@@ -21125,9 +21160,9 @@
               "size": 2618368,
               "version": "2026-12-13-81ecab8",
               "firstSeen": "2026-12-13T04:25:13Z",
-              "verified": "2026-12-27",
-              "etag": "\"6b1d3315-27f400\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6b1d3318-27f400\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:16 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/81ecab8559ff2858-renodx-riseofronin.addon64",
               "history": [
@@ -22602,8 +22637,8 @@
               "version": "2026-12-13-ae19e4d",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-28",
-              "etag": "\"6b1d3315-340400\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
+              "etag": "\"6b1d3318-340400\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:16 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/ae19e4d762f25310-renodx-smt5.addon64",
               "history": [
@@ -23547,9 +23582,9 @@
               "size": 2385408,
               "version": "2026-10-21-95d69dc",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-27",
-              "etag": "\"6abc1289-246600\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6abc128a-246600\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/95d69dc11790ba56-renodx-sonsoftheforest.addon64",
               "history": []
@@ -23850,8 +23885,8 @@
               "version": "2026-10-21-9345234",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6ac0e4b2-2d6000\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "etag": "\"6ac0e4b3-2d6000\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/93452345af06d1cf-renodx-splatoon2.addon64",
               "history": []
@@ -24462,9 +24497,9 @@
               "size": 2286080,
               "version": "2026-10-21-266ef81",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-27",
-              "etag": "\"6abc128a-22e200\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6abc1289-22e200\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/266ef81bbca05104-renodx-sopffo.addon64",
               "history": []
@@ -24685,9 +24720,9 @@
               "size": 2826752,
               "version": "2026-10-21-7dc8a1e",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-27",
-              "etag": "\"6ac0e4b3-2b2200\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6ac0e4b2-2b2200\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/7dc8a1e0f6d7b4c3-renodx-supermario3dworld.addon64",
               "history": []
@@ -25923,8 +25958,8 @@
               "version": "2026-12-13-4366812",
               "firstSeen": "2026-12-13T04:25:13Z",
               "verified": "2026-12-28",
-              "etag": "\"6b1d3315-2b6000\"",
-              "lastModified": "Sat, 12 Dec 2026 11:42:13 GMT",
+              "etag": "\"6b1d3313-2b6000\"",
+              "lastModified": "Sat, 12 Dec 2026 11:42:11 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/43668120f4e3d3d1-renodx-bersekerKhazan.addon64",
               "history": [
@@ -26178,9 +26213,9 @@
               "size": 2766848,
               "version": "2026-12-10-b02d7ad",
               "firstSeen": "2026-12-10T22:41:30Z",
-              "verified": "2026-12-27",
-              "etag": "\"6b1a17f4-2a3800\"",
-              "lastModified": "Thu, 10 Dec 2026 03:09:40 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6b1a17f2-2a3800\"",
+              "lastModified": "Thu, 10 Dec 2026 03:09:38 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/b02d7ad33fff1549-renodx-vanhelsingfinalcut.addon64",
               "history": [
@@ -26989,16 +27024,23 @@
               "name": "renodx-thewitcher3remastered.addon64",
               "arch": "x64",
               "url": "https://oopydoopy.github.io/renodx/renodx-thewitcher3remastered.addon64",
-              "sha256": "54860a56ede3448638b6937773b234bebe4d9104111d7c4c7bf722cb9153d135",
+              "sha256": "57f16f8c3de84212da327fb7269ac36a11b605f93e94d4ff74f1ec1a5a165ca9",
               "size": 3891200,
-              "version": "2026-12-26-54860a5",
-              "firstSeen": "2026-12-26T13:00:45Z",
+              "version": "2026-12-28-57f16f8",
+              "firstSeen": "2026-12-28T22:27:27Z",
               "verified": "2026-12-28",
-              "etag": "\"6b2f61bd-3b6000\"",
-              "lastModified": "Sat, 26 Dec 2026 06:42:05 GMT",
+              "etag": "\"6b324253-3b6000\"",
+              "lastModified": "Mon, 28 Dec 2026 11:04:51 GMT",
               "license": "MIT",
-              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/54860a56ede34486-renodx-thewitcher3remastered.addon64",
+              "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/57f16f8c3de84212-renodx-thewitcher3remastered.addon64",
               "history": [
+                {
+                  "version": "2026-12-26-54860a5",
+                  "sha256": "54860a56ede3448638b6937773b234bebe4d9104111d7c4c7bf722cb9153d135",
+                  "size": 3891200,
+                  "firstSeen": "2026-12-26T13:00:45Z",
+                  "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/54860a56ede34486-renodx-thewitcher3remastered.addon64"
+                },
                 {
                   "version": "2026-12-24-22e47b2",
                   "sha256": "22e47b209e934e6e9e028be2b5ade2eeb89e0dab260b86f37ba8b397e8b3e21a",
@@ -27316,8 +27358,8 @@
               "version": "2026-12-24-d24fdc4",
               "firstSeen": "2026-12-24T22:53:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6b2d7117-26f200\"",
-              "lastModified": "Thu, 24 Dec 2026 19:23:03 GMT",
+              "etag": "\"6b2d7115-26f200\"",
+              "lastModified": "Thu, 24 Dec 2026 19:23:01 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/d24fdc41e69e22d1-renodx-terraria-tml.addon64",
               "history": [
@@ -28962,8 +29004,8 @@
               "version": "2026-10-21-38a37de",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2026-12-28",
-              "etag": "\"6ac0e4b3-267600\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b2-267600\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/38a37de1048e6d6b-renodx-xbcx.addon64",
               "history": []
@@ -29081,9 +29123,9 @@
               "size": 8398848,
               "version": "2026-10-21-f30df27",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-27",
-              "etag": "\"6abc128a-802800\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
+              "verified": "2026-12-28",
+              "etag": "\"6abc128b-802800\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:31 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/f30df2789583bb9c-renodx-yakuza0.addon64",
               "history": []
@@ -46148,7 +46190,7 @@
       }
     },
     "luma": {
-      "updated": "2026-12-28T06:29:46Z",
+      "updated": "2026-12-28T22:27:27Z",
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/wiki/Filoppi/Luma-Framework/Home.md",
@@ -46159,7 +46201,7 @@
           "count": 73
         }
       ],
-      "release": "latest-905",
+      "release": "latest-917",
       "packages": [
         {
           "id": "Batman_Arkham_Knight",
@@ -46167,16 +46209,22 @@
             {
               "name": "Luma-Batman_Arkham_Knight.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Batman_Arkham_Knight.zip",
-              "sha256": "c7e38859a6236309f3be88325e8f9ee32684a29c99adcd10ece742bb8b31360a",
-              "size": 37312237,
-              "version": "2026-12-27-c7e3885",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E81F974B4\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:10 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Batman_Arkham_Knight.zip",
+              "sha256": "1dcf0833a6b1e7035ed36d83884c1f103307f97e8c3d186ccb9a5a7349e11a15",
+              "size": 37312250,
+              "version": "2026-12-28-1dcf083",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB71781A1\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:52 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-c7e3885",
+                  "sha256": "c7e38859a6236309f3be88325e8f9ee32684a29c99adcd10ece742bb8b31360a",
+                  "size": 37312237,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-97c5834",
                   "sha256": "97c5834b930cb733ae1cf7802add55a3a2e474cd52e6c7959c6a0e7b76195fc6",
@@ -46277,16 +46325,22 @@
             {
               "name": "Luma-Beyond_Two_Souls.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Beyond_Two_Souls.zip",
-              "sha256": "6b6a65880330baad0b9d31fd53dfa7ef166fdf0315f1721ab4c154f35c950ab2",
-              "size": 2728859,
-              "version": "2026-12-27-6b6a658",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7817ACE7\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:53 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Beyond_Two_Souls.zip",
+              "sha256": "76ee22bb32c46b18e4ae07e91d8dea4fdb7c27376491cd5d99ae05d6b25ab075",
+              "size": 5257094,
+              "version": "2026-12-28-76ee22b",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2E15AB5\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-6b6a658",
+                  "sha256": "6b6a65880330baad0b9d31fd53dfa7ef166fdf0315f1721ab4c154f35c950ab2",
+                  "size": 2728859,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-9740105",
                   "sha256": "9740105701f2c7932742570f7421fff4c2e0f5cdcd3911963d671a94a9eedd58",
@@ -46400,12 +46454,6 @@
                   "sha256": "09513a3486be82c4d6f7a085ec00ef66e9c1041d2fc80318c0d4160d5d196b1b",
                   "size": 5216930,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-66770e9",
-                  "sha256": "66770e9ec6b393ca5e55b03b391b7b62f0647d708b9fae5eab15b0930ab48da4",
-                  "size": 5216929,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -46417,16 +46465,22 @@
             {
               "name": "Luma-BioShock_Series-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-BioShock_Series-x32.zip",
-              "sha256": "0b8e800b95885cc67d5892e920e86ac6355439683e0f83da10d22bf3b5d60814",
-              "size": 4637513,
-              "version": "2026-12-27-0b8e800",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7A1F8C63\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:57 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-BioShock_Series-x32.zip",
+              "sha256": "fdfe4b6a2dd30535bfec96c637a5ef8739b71f04869fc0f11c4e90c0ab7e3dda",
+              "size": 4637531,
+              "version": "2026-12-28-fdfe4b6",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB26008E1\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:44 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-0b8e800",
+                  "sha256": "0b8e800b95885cc67d5892e920e86ac6355439683e0f83da10d22bf3b5d60814",
+                  "size": 4637513,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-10ed5a4",
                   "sha256": "10ed5a4a104bf39ccca440ff292a58cbad85b7eac0c0888b45389c2fecba1ff5",
@@ -46540,12 +46594,6 @@
                   "sha256": "e3a43aabf70168e0354a38f17abbffcef2353e25e629d4266eb9c209e7b5a134",
                   "size": 4456061,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-78eee7e",
-                  "sha256": "78eee7e7cc3ca2a06cb5bc7e35ec4d806d7afb9d9bb7249d3ddfcc7207abae54",
-                  "size": 4456061,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -46557,16 +46605,22 @@
             {
               "name": "Luma-Blue_Reflection_Second_Light.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Blue_Reflection_Second_Light.zip",
-              "sha256": "5cde4d00e6403ad8cf7eccd9fad98e79a688567f8b62a3b7b503f23d47d90244",
-              "size": 37510097,
-              "version": "2026-12-27-5cde4d0",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B5362CF\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:59 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Blue_Reflection_Second_Light.zip",
+              "sha256": "4503529dc5615a45ea5b30b958deeccd16de5104791a1895c473a46f1d5ce195",
+              "size": 37510111,
+              "version": "2026-12-28-4503529",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB704AB1A\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:52 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-5cde4d0",
+                  "sha256": "5cde4d00e6403ad8cf7eccd9fad98e79a688567f8b62a3b7b503f23d47d90244",
+                  "size": 37510097,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-ae899f2",
                   "sha256": "ae899f2c96e6ebb80af403b9cda6114560987a51200f840bdab855bee49318d6",
@@ -46680,12 +46734,6 @@
                   "sha256": "de2a29c5c90759cf56e2ecd7c405e1a9b1ebd9dcff36edec6a121f8954957a1d",
                   "size": 37466932,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-722c9bc",
-                  "sha256": "722c9bcb5eb622ebdea48eacbd0b42fe815d7273bf9b95cf9434d89040ba3279",
-                  "size": 37466931,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -46697,16 +46745,22 @@
             {
               "name": "Luma-Borderlands_2_and_The_Pre-Sequel-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Borderlands_2_and_The_Pre-Sequel-x32.zip",
-              "sha256": "c0f4ab67683eac5c08580d3c41b938736f9828efe446f59f18bcc1565594eb5f",
-              "size": 131440183,
-              "version": "2026-12-27-c0f4ab6",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E87B2676D\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:19 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Borderlands_2_and_The_Pre-Sequel-x32.zip",
+              "sha256": "e28750f9028252a5931d6eb9db29e52d435b6a8f1f123774aaf1cd55c1e7991c",
+              "size": 131440198,
+              "version": "2026-12-28-e28750f",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABC2271BB\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:01 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-c0f4ab6",
+                  "sha256": "c0f4ab67683eac5c08580d3c41b938736f9828efe446f59f18bcc1565594eb5f",
+                  "size": 131440183,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-dc842bd",
                   "sha256": "dc842bdfb1edc834b899f65cf6af50de39c803cee23f175075fa6ece2e21cce2",
@@ -46820,12 +46874,6 @@
                   "sha256": "71dce22a37b115dd7bb1eafa43ee13c1f7b2ba615447c3c5bd6ff54c2b67eb65",
                   "size": 131325653,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-bfac38c",
-                  "sha256": "bfac38cdec8b4fea4c97c0232deabcbcd775881039be24bad15f7ea754f4837b",
-                  "size": 131325650,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -46837,16 +46885,22 @@
             {
               "name": "Luma-Borderlands_GOTY_Enhanced.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Borderlands_GOTY_Enhanced.zip",
-              "sha256": "8da006d5cb005c8c1396044119f1ac2028c078fcc1f11d10d03beac3fff72d8a",
-              "size": 136151297,
-              "version": "2026-12-27-8da006d",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E88E8545D\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:21 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Borderlands_GOTY_Enhanced.zip",
+              "sha256": "0b3f692636b9c014d47b0711daece6d21211c0474439bdebe489fd47b10c3da3",
+              "size": 136151311,
+              "version": "2026-12-28-0b3f692",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABB079D1C\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:59 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-8da006d",
+                  "sha256": "8da006d5cb005c8c1396044119f1ac2028c078fcc1f11d10d03beac3fff72d8a",
+                  "size": 136151297,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-6b1d6e0",
                   "sha256": "6b1d6e0fee55de851eeef5b3822e71b1642d7ecb97535281abecc5f1cf766d59",
@@ -46960,12 +47014,6 @@
                   "sha256": "f44d48c70214231236c8410ddfc6b016be4d164f8e59c534267197b370ecfdba",
                   "size": 136065480,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-7b6e430",
-                  "sha256": "7b6e430dfc880c2d3897ab8d903497dbc8900b97df559eaaf848aceff9f6adcb",
-                  "size": 136065479,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -46977,16 +47025,22 @@
             {
               "name": "Luma-Burnout_Paradise_Remastered-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Burnout_Paradise_Remastered-x32.zip",
-              "sha256": "cb3a73cf65ce1f229a1127e9d5678bc139af344415675318ce1469210f5d4990",
-              "size": 4509043,
-              "version": "2026-12-27-cb3a73c",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76762A02\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:50 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Burnout_Paradise_Remastered-x32.zip",
+              "sha256": "40fc4564b43494562af30d2615505a7515bea7d55abdecd8767c1f19a3c3ddbc",
+              "size": 4509059,
+              "version": "2026-12-28-40fc456",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB27526D0\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-cb3a73c",
+                  "sha256": "cb3a73cf65ce1f229a1127e9d5678bc139af344415675318ce1469210f5d4990",
+                  "size": 4509043,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-f1b5f82",
                   "sha256": "f1b5f8210624661529c573218ba77e7ebb2f03f02b78e79628848d9263f6f2c8",
@@ -47100,12 +47154,6 @@
                   "sha256": "211119f3957b3d774d75531b5560c8c68f46b3b78026fbf856bb4a3468719661",
                   "size": 4441498,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-7d875d3",
-                  "sha256": "7d875d32ee8958da97bbdd06170a020384395040a4a3450ef5c95eeeb2571ca3",
-                  "size": 4441498,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -47117,16 +47165,22 @@
             {
               "name": "Luma-Call_of_Duty_Black_Ops_3.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Call_of_Duty_Black_Ops_3.zip",
-              "sha256": "85f5a113f18a359469929d7f0e2e7c092aff0a9b7e0a4af498f9870ca4288501",
-              "size": 34892205,
-              "version": "2026-12-27-85f5a11",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E814BC328\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:09 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Call_of_Duty_Black_Ops_3.zip",
+              "sha256": "6a05cc2e475ee0499fbbd346922f67c144ac714ec755b5b85f3f117bc7517511",
+              "size": 37420438,
+              "version": "2026-12-28-6a05cc2",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABFD88914\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:07 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-85f5a11",
+                  "sha256": "85f5a113f18a359469929d7f0e2e7c092aff0a9b7e0a4af498f9870ca4288501",
+                  "size": 34892205,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-4a1adac",
                   "sha256": "4a1adacbade61ce6352617d40ea70396558e69ac58f255a112483a78f3710501",
@@ -47240,12 +47294,6 @@
                   "sha256": "8b127fef8202c2d5dd31ac8443f4381096e6266c39cf3ff14288b4377280ae49",
                   "size": 37378438,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-3c1e02b",
-                  "sha256": "3c1e02b156c2a64dfefe4cd756a11fb0dcc3d6877a024c724c09f173ed46fcf0",
-                  "size": 37378439,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -47257,16 +47305,22 @@
             {
               "name": "Luma-Call_of_Duty_DX11.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Call_of_Duty_DX11.zip",
-              "sha256": "b75132cc5cfb282e4ca5e90a0bef859764af7cb06e6195c96928725e2fca5065",
-              "size": 5366923,
-              "version": "2026-12-27-b75132c",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E769FA358\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Call_of_Duty_DX11.zip",
+              "sha256": "e8b08f17fa43f5e87d25d855b9ee30e18b716ddb690b71b487a5cd85d5b64d6b",
+              "size": 5366939,
+              "version": "2026-12-28-e8b08f1",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2A8B027\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-b75132c",
+                  "sha256": "b75132cc5cfb282e4ca5e90a0bef859764af7cb06e6195c96928725e2fca5065",
+                  "size": 5366923,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-7f02bc8",
                   "sha256": "7f02bc82a752f95bc1c926f6ef9e3eef2313aa86671a456d723526951558d80f",
@@ -47313,16 +47367,22 @@
             {
               "name": "Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip",
-              "sha256": "736a22987b746eb92c8c53c3ca57e046ea0ea2d28ea13bba7d20a52f6783aaf3",
-              "size": 4596068,
-              "version": "2026-12-27-736a229",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7664B188\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:50 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip",
+              "sha256": "626cd178b40a115dbf24daf73911f59a36b9a354b0f4dbcba61d44adfedc5871",
+              "size": 4596085,
+              "version": "2026-12-28-626cd17",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB7644FE9\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:53 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-736a229",
+                  "sha256": "736a22987b746eb92c8c53c3ca57e046ea0ea2d28ea13bba7d20a52f6783aaf3",
+                  "size": 4596068,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-8b7b63e",
                   "sha256": "8b7b63e7edd2707994f9a5586d0920f93c7108fabd39abf79f305c0133238b44",
@@ -47436,12 +47496,6 @@
                   "sha256": "6d83e99cda0427fd1afa120f266582c0de8379a37c78257797a77e1b825ca83d",
                   "size": 4482968,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-1df92cb",
-                  "sha256": "1df92cb1b4440cebb04a36dd1d2d48ee012c7d6a15d30ceb99bc23506538aa1b",
-                  "size": 4482967,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -47453,16 +47507,22 @@
             {
               "name": "Luma-Deus_Ex_Mankind_Divided.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Deus_Ex_Mankind_Divided.zip",
-              "sha256": "49f4a0549614c792304bad63bd3b9b3bd3be150f6fbbb2f5afbae333a9dfe49c",
-              "size": 34747500,
-              "version": "2026-12-27-49f4a05",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E8155004A\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:09 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Deus_Ex_Mankind_Divided.zip",
+              "sha256": "ca9d1238b031a12c4d20acb51784a262e4e1f09c469977097ba1a19fb1e99f23",
+              "size": 37275734,
+              "version": "2026-12-28-ca9d123",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABD6E1EDE\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:03 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-49f4a05",
+                  "sha256": "49f4a0549614c792304bad63bd3b9b3bd3be150f6fbbb2f5afbae333a9dfe49c",
+                  "size": 34747500,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-f4ab248",
                   "sha256": "f4ab248e6c56f03a7bc8ff22b910f41ae9a961db27295fd9a6de3841d8374da6",
@@ -47576,12 +47636,6 @@
                   "sha256": "f65c894ad5812db05390af5eb08f2e4774df9ef0c66516743142370f4c606261",
                   "size": 37234283,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-54827d9",
-                  "sha256": "54827d977a5780b498a38c0b18d6b4429b950a42a315b7dfbcbcb6ca4c240413",
-                  "size": 37234285,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -47593,16 +47647,22 @@
             {
               "name": "Luma-Dishonored_2.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Dishonored_2.zip",
-              "sha256": "94871787447eae403fb0e08f26bdc8bf93138f75421d506e80c06a93a7d5269a",
-              "size": 37350431,
-              "version": "2026-12-27-9487178",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B6832EA\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:59 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Dishonored_2.zip",
+              "sha256": "9d55f6f08685fd9797a4044d443a2f43953cfe73b1a1ea33abbde1b602a63924",
+              "size": 37350445,
+              "version": "2026-12-28-9d55f6f",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAC0E575C3\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:09 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-9487178",
+                  "sha256": "94871787447eae403fb0e08f26bdc8bf93138f75421d506e80c06a93a7d5269a",
+                  "size": 37350431,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-972888a",
                   "sha256": "972888a33d2fa86a1cb1e9d622229c4900e719eb75eb3e3d7c32a2bb0efda3bb",
@@ -47716,12 +47776,6 @@
                   "sha256": "4a63b8b0184e2873ed49625d665aff16ae6eea71829b05d3c589c8b76c31bd4e",
                   "size": 37302355,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-fb1226f",
-                  "sha256": "fb1226fda7e4be12c66571d72dea59cb18411bdd60d828e930d6df0e6853f724",
-                  "size": 37302354,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -47733,16 +47787,22 @@
             {
               "name": "Luma-Dying_Light.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Dying_Light.zip",
-              "sha256": "b7e9a3f3bc1483132d10c2c12f290e291ebad92493ff464b6116b148c90e14d4",
-              "size": 36415434,
-              "version": "2026-12-27-b7e9a3f",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B403E91\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:58 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Dying_Light.zip",
+              "sha256": "d27243accd7c0a09927adfb2092ee99cbda46ac7d2b7d83905f072fca2470455",
+              "size": 36415449,
+              "version": "2026-12-28-d27243a",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB717F654\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:52 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-b7e9a3f",
+                  "sha256": "b7e9a3f3bc1483132d10c2c12f290e291ebad92493ff464b6116b148c90e14d4",
+                  "size": 36415434,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-7f3718b",
                   "sha256": "7f3718b3d553f36943a7ff998df1a5369be5dcf8a8c16d6367017f37b4204628",
@@ -47777,16 +47837,22 @@
             {
               "name": "Luma-Dying_Light_2.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Dying_Light_2.zip",
-              "sha256": "71c0f0f96184407b5ceb9f4601773a3101103a55c4b1a6461119525f087dd4dc",
-              "size": 2711477,
-              "version": "2026-12-27-71c0f0f",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E75D35906\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:49 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Dying_Light_2.zip",
+              "sha256": "73f18dc10be18a489a89bd735a68594b624b8d38de91285493b9d0ec3ef4e158",
+              "size": 5239711,
+              "version": "2026-12-28-73f18dc",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB7681C2B\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:53 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-71c0f0f",
+                  "sha256": "71c0f0f96184407b5ceb9f4601773a3101103a55c4b1a6461119525f087dd4dc",
+                  "size": 2711477,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-cd1213b",
                   "sha256": "cd1213b7a7112478b6b641413275d3f9fd52d9b73d14bc97fdea21c4dfed6662",
@@ -47900,12 +47966,6 @@
                   "sha256": "8f438c9552cf0c9c1f7a79282195eef01cdb1adb154ffbdfbdda6d27abfe131f",
                   "size": 5201238,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-467c810",
-                  "sha256": "467c8104efeb59536237cee34add3d95cdeaeaedc8e97d5614355f50d4f29c71",
-                  "size": 5201238,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -47917,16 +47977,22 @@
             {
               "name": "Luma-Fallout_4.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Fallout_4.zip",
-              "sha256": "c0663f93d59426daa379cfaded04d3b75514f4fb77a80e9eaf157d667c652bc7",
-              "size": 36419226,
-              "version": "2026-12-27-c0663f9",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E822E4819\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:10 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Fallout_4.zip",
+              "sha256": "8ed40b5b69838ba4cca4da97c8133fc4308a3cc933a8a651c2f7f32f1f9932d2",
+              "size": 36419240,
+              "version": "2026-12-28-8ed40b5",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB71CABF1\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:52 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-c0663f9",
+                  "sha256": "c0663f93d59426daa379cfaded04d3b75514f4fb77a80e9eaf157d667c652bc7",
+                  "size": 36419226,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-83a781e",
                   "sha256": "83a781efa93c14c8f1f08eda8c08553b3815f5a1904f94ddfa3e6f37471fb0e8",
@@ -48040,12 +48106,6 @@
                   "sha256": "51a7cad9754ac81642a1622735c7900032a7af5914e5b543860f4fa708f31f03",
                   "size": 36372646,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-7b7ef0a",
-                  "sha256": "7b7ef0a6e1b2de1d80d846196b82e77f482a00f3c7293b1a2698f0814a2d13f0",
-                  "size": 36372645,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -48057,16 +48117,22 @@
             {
               "name": "Luma-Far_Cry_5.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Far_Cry_5.zip",
-              "sha256": "3e33f8da112aeec7e94a50ddc26bfa53c7970cafbe41c1d9129f736dc782514e",
-              "size": 36442191,
-              "version": "2026-12-27-3e33f8d",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B1BA1B6\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:58 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Far_Cry_5.zip",
+              "sha256": "0936c39b5e75a5a61e2d3f46a556c21abd9145af692e0ac1002804beedcfe116",
+              "size": 36442206,
+              "version": "2026-12-28-0936c39",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABED32EDC\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:05 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-3e33f8d",
+                  "sha256": "3e33f8da112aeec7e94a50ddc26bfa53c7970cafbe41c1d9129f736dc782514e",
+                  "size": 36442191,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-e836afe",
                   "sha256": "e836afe90a01e7bf0895aa95634ba2e3095d3cb23e1b58c4cc38234f9a78461d",
@@ -48180,12 +48246,6 @@
                   "sha256": "a465336ebefd52cc29bce0a35e84154af1d78f24c5f47920d3e8d082b381dbf7",
                   "size": 36396865,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-4971fc0",
-                  "sha256": "4971fc0c0345d9a37ecbbfba9f4f47607232712c420146ff35f7e618f3c818ee",
-                  "size": 36396864,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -48197,16 +48257,22 @@
             {
               "name": "Luma-Final_Fantasy_VII_Remake.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Final_Fantasy_VII_Remake.zip",
-              "sha256": "7b317538c82aafce1cf61dffd633d82ec41f159015c9966cee7fca3744305654",
-              "size": 134213877,
-              "version": "2026-12-27-7b31753",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E801BB69D\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:07 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Final_Fantasy_VII_Remake.zip",
+              "sha256": "5e52264514847456662fe3e6ecd0de0d3bd9c5f8d47d15416ac53b63a9571b18",
+              "size": 136742111,
+              "version": "2026-12-28-5e52264",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CACB87F8B2\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:27 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-7b31753",
+                  "sha256": "7b317538c82aafce1cf61dffd633d82ec41f159015c9966cee7fca3744305654",
+                  "size": 134213877,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-438c19d",
                   "sha256": "438c19db105b92aa312a794ad7d24bd4dbe13cf546b12c2fde546ac377976fce",
@@ -48320,12 +48386,6 @@
                   "sha256": "1d51274c9834e73f4bd77dc7654471bd211600d3caf38921e9ea43dd1d2af5c2",
                   "size": 136695944,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-526cd97",
-                  "sha256": "526cd9773f7a4631cf88d6a44130b780a97c5f5db79e745bf0cbe8cc12f10479",
-                  "size": 136695944,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -48337,16 +48397,22 @@
             {
               "name": "Luma-Final_Fantasy_XV.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Final_Fantasy_XV.zip",
-              "sha256": "6af48a242ef3ddae1bb7e63b311f2c5603ee5d6b8d224a2be0025da3ed8d639e",
-              "size": 136791578,
-              "version": "2026-12-27-6af48a2",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E80675E7B\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:07 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Final_Fantasy_XV.zip",
+              "sha256": "11b5a02d6674f7e963338c8c7607fb4b7f87e3a43726a19bef7c9f004b8c50ad",
+              "size": 136791593,
+              "version": "2026-12-28-11b5a02",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABC3741DD\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:01 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-6af48a2",
+                  "sha256": "6af48a242ef3ddae1bb7e63b311f2c5603ee5d6b8d224a2be0025da3ed8d639e",
+                  "size": 136791578,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-12d2e45",
                   "sha256": "12d2e45fd3c292d6c8dc6d326096fa810f330177d3ef8b9adb6cab82bb8bda79",
@@ -48460,12 +48526,6 @@
                   "sha256": "e607ac9b729d0b5438746f9df2f724f919e0a1e2cbf78acb73489161b4dd085d",
                   "size": 136739738,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-893b0c9",
-                  "sha256": "893b0c99ce3595728b811ef4155e04a08868306e00a8d6e82ca8a79a31625785",
-                  "size": 136739738,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -48477,16 +48537,22 @@
             {
               "name": "Luma-Granblue_Fantasy_Relink.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Granblue_Fantasy_Relink.zip",
-              "sha256": "7b3322d408d7ed3a58fd62b8566082975e6d06353fc53cd614759a5f773b5eb1",
-              "size": 131798684,
-              "version": "2026-12-27-7b3322d",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7FCB2DB7\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:06 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Granblue_Fantasy_Relink.zip",
+              "sha256": "e2a39a2ee7dd62db637ce85e2bcb9d7ee85243b12ccabf3e4f20192a70a71a84",
+              "size": 131798698,
+              "version": "2026-12-28-e2a39a2",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CACBB600DC\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:27 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-7b3322d",
+                  "sha256": "7b3322d408d7ed3a58fd62b8566082975e6d06353fc53cd614759a5f773b5eb1",
+                  "size": 131798684,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-0906bba",
                   "sha256": "0906bbaa349f9a1ad22ed0f76f7d5e69f942caa792cfad37b9e6871380575bbc",
@@ -48600,12 +48666,6 @@
                   "sha256": "aa5ca39e0fc19358b5003396a22569aa166c90c65236e88bd83da3be6d3db520",
                   "size": 131759358,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-20b6978",
-                  "sha256": "20b69781767eb64d9f7bdaffbc16d3542d2d7160823437b118ca0562228cce0c",
-                  "size": 131759357,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -48617,16 +48677,22 @@
             {
               "name": "Luma-GreedFall.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-GreedFall.zip",
-              "sha256": "bed54fab98c61656c189e2dbdd3fdaa93462f445d1ff58f44608cc112529e016",
-              "size": 37273110,
-              "version": "2026-12-27-bed54fa",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7BAEB078\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:59 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-GreedFall.zip",
+              "sha256": "086411a8c82fafd6e948753a340845250d71e728cccc6a9975c0e09b8fc23771",
+              "size": 37273126,
+              "version": "2026-12-28-086411a",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABDB8F291\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:03 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-bed54fa",
+                  "sha256": "bed54fab98c61656c189e2dbdd3fdaa93462f445d1ff58f44608cc112529e016",
+                  "size": 37273110,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-aa79278",
                   "sha256": "aa79278942bb202aae6ad9bfbd7cecad78295bab339a8800a1519397c9a77d1f",
@@ -48740,12 +48806,6 @@
                   "sha256": "37232e2963604921c9438c4b52729b44e25afbff73cebe4967401393f444f3ad",
                   "size": 37232052,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-48ad36a",
-                  "sha256": "48ad36ad227ca701b6c284f1c755ee0138b1061740efac7bf7fb22f0d69c6917",
-                  "size": 37232051,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -48757,16 +48817,22 @@
             {
               "name": "Luma-Halo_The_Master_Chief_Collection.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Halo_The_Master_Chief_Collection.zip",
-              "sha256": "3a4b2d1b1f6adc13d29d7acf9f58be23dda8685510cdec03610e0432d77ff40a",
-              "size": 5564704,
-              "version": "2026-12-27-3a4b2d1",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7BD89C21\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:59 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Halo_The_Master_Chief_Collection.zip",
+              "sha256": "753cdf2db3adddbb557a9df5369872274301fa6229fa1e7b0c01e67468a88bf2",
+              "size": 5564718,
+              "version": "2026-12-28-753cdf2",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB30CA6C4\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:46 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-3a4b2d1",
+                  "sha256": "3a4b2d1b1f6adc13d29d7acf9f58be23dda8685510cdec03610e0432d77ff40a",
+                  "size": 5564704,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-1520039",
                   "sha256": "1520039b1d712bf049bdfd286e3d3b58a14bc1e5e3e2af81b13c88945d22e350",
@@ -48880,12 +48946,6 @@
                   "sha256": "ce9b87ded927e507c1f83131701be892ac3962ce3cb5e892189c956bc9abe751",
                   "size": 5521284,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-29019aa",
-                  "sha256": "29019aa754ec08c5a781f5a2b37ad2ba532e14ff833eb1bfd4042f1e2d69c381",
-                  "size": 5521282,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -48897,16 +48957,22 @@
             {
               "name": "Luma-Heaven_Burns_Red.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Heaven_Burns_Red.zip",
-              "sha256": "c6ac5f9c8a3cfadebe53236b9074e5592a295cca74dc5131b405cbc7211c9c05",
-              "size": 2724073,
-              "version": "2026-12-27-c6ac5f9",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E75D5A06B\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:49 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Heaven_Burns_Red.zip",
+              "sha256": "b5161b2939949be87e83eb828d6c421540e7b26b94000acb8a981ff2f7f7d19c",
+              "size": 5252308,
+              "version": "2026-12-28-b5161b2",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2B37978\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-c6ac5f9",
+                  "sha256": "c6ac5f9c8a3cfadebe53236b9074e5592a295cca74dc5131b405cbc7211c9c05",
+                  "size": 2724073,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-3e24976",
                   "sha256": "3e24976667171d1ef620b238784a8abe250b94d4914e6db79dc3f8d60fcd43ac",
@@ -49020,12 +49086,6 @@
                   "sha256": "d5086c0fdc6a63b06c3b1421a85687ae8b027b532f9e0f7af57adb6a71171c8b",
                   "size": 5208117,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-43c95fd",
-                  "sha256": "43c95fd18196ae83d93b001c49c1d7f89a17afb8114ffdbba8d57d7cda9decb4",
-                  "size": 5208118,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -49037,16 +49097,22 @@
             {
               "name": "Luma-Heavy_Rain.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Heavy_Rain.zip",
-              "sha256": "da31f0243e39da1829ed1b9de34a60499271298b8ede29c7f1dec240e04e4074",
-              "size": 5285842,
-              "version": "2026-12-27-da31f02",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76A1EAB3\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Heavy_Rain.zip",
+              "sha256": "dd0ef99baaee7c9aa39285c442e66101a36a32407eb7d3e1d07d3eca791997e7",
+              "size": 5285856,
+              "version": "2026-12-28-dd0ef99",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2DC7E29\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-da31f02",
+                  "sha256": "da31f0243e39da1829ed1b9de34a60499271298b8ede29c7f1dec240e04e4074",
+                  "size": 5285842,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-737d170",
                   "sha256": "737d1700f51be56c502f0dc86aa1bd4bde0e52a09a888fbe20c762e5e3eefd01",
@@ -49160,12 +49226,6 @@
                   "sha256": "f77c6437da0a5101b42b45ff47e1449144a4acca122daf4e788891aec9f384b4",
                   "size": 5245919,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-1e27fee",
-                  "sha256": "1e27fee00d7158789884231cc666aa9fd7ea2f4da979ab59850317ecb7edd087",
-                  "size": 5245920,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -49177,16 +49237,22 @@
             {
               "name": "Luma-INSIDE.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-INSIDE.zip",
-              "sha256": "867796cfb56f35c5c83721d6c2d4209f8c4a624c100a6d4fbdaf20de39a05307",
-              "size": 5301526,
-              "version": "2026-12-27-867796c",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76A065CD\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-INSIDE.zip",
+              "sha256": "a82c659dfa59c8f91746f21fcd63f8975481d31909129346e1e82e785f096e4d",
+              "size": 5301541,
+              "version": "2026-12-28-a82c659",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2D360B0\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-867796c",
+                  "sha256": "867796cfb56f35c5c83721d6c2d4209f8c4a624c100a6d4fbdaf20de39a05307",
+                  "size": 5301526,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-572e27a",
                   "sha256": "572e27acef4fc741cadb4fbf8002e9a0ae7dde6ff84f2a8c30c380eff0b707ed",
@@ -49300,12 +49366,6 @@
                   "sha256": "24d1f3c5f3ef31bab5472343ae35779c7a03f2b339d8e6cb6238fc7ef5c8ca75",
                   "size": 5261895,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-05b0e27",
-                  "sha256": "05b0e27925bd9f372d144f96ea5678c801162260631587ecd94ca7667cec1fe3",
-                  "size": 5261895,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -49317,16 +49377,22 @@
             {
               "name": "Luma-Just_Cause_3.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Just_Cause_3.zip",
-              "sha256": "7d4639f1993f13880a274a0992d6ea283d92fd1f39c602b8bae20f0a789506ed",
-              "size": 34808553,
-              "version": "2026-12-27-7d4639f",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E839B5706\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:12 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Just_Cause_3.zip",
+              "sha256": "6b7cc2537fc61dce0d944f92c75f338a407eec4e5e376df06c96e4c6744cb0fa",
+              "size": 37336786,
+              "version": "2026-12-28-6b7cc25",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB741E94D\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:53 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-7d4639f",
+                  "sha256": "7d4639f1993f13880a274a0992d6ea283d92fd1f39c602b8bae20f0a789506ed",
+                  "size": 34808553,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-bde3dae",
                   "sha256": "bde3dae10f6e5c92f8cd82058369e9d896460372f5e582b79891d269e917d769",
@@ -49440,12 +49506,6 @@
                   "sha256": "0cd1bec2d68df20354d254fa59d6cb4bebaeab8814492eb76f7cbbd030464f95",
                   "size": 37293215,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-21485bd",
-                  "sha256": "21485bdf9b93dc5e1b5720a0774b27e0e69b1bcc64158bf2b06992683956daf1",
-                  "size": 37293216,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -49457,16 +49517,22 @@
             {
               "name": "Luma-Kingdom_Come_Deliverance.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Kingdom_Come_Deliverance.zip",
-              "sha256": "f7e2cb6b6b087b44b171aabf377bd347d004ee244d53279d56b5d722e6e90a5d",
-              "size": 36399555,
-              "version": "2026-12-27-f7e2cb6",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B29270A\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:58 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Kingdom_Come_Deliverance.zip",
+              "sha256": "64ded88c3eb777ae1b65d375efeddc489d0852cbae82bcbccea22c63a3dffa2a",
+              "size": 36399569,
+              "version": "2026-12-28-64ded88",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB6DF72A9\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:52 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-f7e2cb6",
+                  "sha256": "f7e2cb6b6b087b44b171aabf377bd347d004ee244d53279d56b5d722e6e90a5d",
+                  "size": 36399555,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-d2d0ec2",
                   "sha256": "d2d0ec20d69bb607da621e21b74a083cee9f8516473d0253e4b164f3126a3581",
@@ -49580,12 +49646,6 @@
                   "sha256": "0d4f59772796561d29af474292750bd2971d7b163a92fb406043037cb2bce6e6",
                   "size": 36354611,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-cb7d268",
-                  "sha256": "cb7d268ae068b6c28278fea74d14d33cf962529b0a2de7ee5cb29d688f413c25",
-                  "size": 36354611,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -49597,16 +49657,22 @@
             {
               "name": "Luma-L.A._Noire-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-L.A._Noire-x32.zip",
-              "sha256": "03782e2b1c131b2e889917ff107dcb83c52c7c54e5f35598511d7f1f5f8d9824",
-              "size": 4440275,
-              "version": "2026-12-27-03782e2",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E792B4B18\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:55 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-L.A._Noire-x32.zip",
+              "sha256": "223d51dea9050e09a8df6e142fa6719fd3ca655d4abb6aeb7c924a2432f98d51",
+              "size": 4440291,
+              "version": "2026-12-28-223d51d",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2800792\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-03782e2",
+                  "sha256": "03782e2b1c131b2e889917ff107dcb83c52c7c54e5f35598511d7f1f5f8d9824",
+                  "size": 4440275,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-8627408",
                   "sha256": "862740835f9bda6cc7b6de4b411fd092ad1e5024553bb9f280d55169af8a57e9",
@@ -49720,12 +49786,6 @@
                   "sha256": "ccd3fbdf932366e252d87da31b5a202abb244ce29bb4e5b5d4db1cbfc432dcd1",
                   "size": 4376096,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-8ac2c61",
-                  "sha256": "8ac2c6158f637afdc68e18a915404792c549b7d5f027e236651eec7ae9b321c7",
-                  "size": 4376097,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -49737,16 +49797,22 @@
             {
               "name": "Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip",
-              "sha256": "725722d0c9e76172de335ae9960365128d0b1b358f54ba88d126e550682d5c79",
-              "size": 4449276,
-              "version": "2026-12-27-725722d",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7670642E\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:50 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip",
+              "sha256": "b6ef1a6d1d26333d2128131a99797cf04ed75e883c30389aea18af19ccd51d2d",
+              "size": 4449293,
+              "version": "2026-12-28-b6ef1a6",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB278578B\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-725722d",
+                  "sha256": "725722d0c9e76172de335ae9960365128d0b1b358f54ba88d126e550682d5c79",
+                  "size": 4449276,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-5957a84",
                   "sha256": "5957a84ab847552437db7cef7d0246335e02f06a9805970fbd432a0e5bcc6a6a",
@@ -49860,12 +49926,6 @@
                   "sha256": "4a6c8794d7bac84005b87b44d25c54407633cb9c5a0205fcbe033cf7f7c3a07b",
                   "size": 4387727,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-e26cbeb",
-                  "sha256": "e26cbebf2bc00a1d9679ccf28153b13f1280fc43db2704592b66569e0617a39b",
-                  "size": 4387726,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -49877,16 +49937,22 @@
             {
               "name": "Luma-Lego_City_Undercover.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Lego_City_Undercover.zip",
-              "sha256": "75033eeeb3a122da49fb21130aea7451bd6581b9bc25dcf4115d49b926917996",
-              "size": 5270034,
-              "version": "2026-12-27-75033ee",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76A84C29\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Lego_City_Undercover.zip",
+              "sha256": "54880fa0f6f8773676e890ed0ad59b6206d09e5690a66ca8d46226f00bd49ed1",
+              "size": 5270049,
+              "version": "2026-12-28-54880fa",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2CC8A8E\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-75033ee",
+                  "sha256": "75033eeeb3a122da49fb21130aea7451bd6581b9bc25dcf4115d49b926917996",
+                  "size": 5270034,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-fa40a52",
                   "sha256": "fa40a5292d4d23adfb641932a82e7acf0c5e4bf8a6051e84bdf1a10d6b04beb1",
@@ -50000,12 +50066,6 @@
                   "sha256": "d74738ce29544927a3a0b3feb609faa62c696844ad49f415654e216d5422f5e8",
                   "size": 5225266,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-8edb8be",
-                  "sha256": "8edb8be5ee2cd010e504589289a7b48922db2b786bb960d4cbb472948587507d",
-                  "size": 5225266,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -50017,16 +50077,22 @@
             {
               "name": "Luma-Mafia_Definitive_Edition.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Mafia_Definitive_Edition.zip",
-              "sha256": "abee3e90265d0d418f38743f3e06d93b21c19dbd6033bf6a544dbd84cbe08a3a",
-              "size": 33893404,
-              "version": "2026-12-27-abee3e9",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7ABB33C8\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:58 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Mafia_Definitive_Edition.zip",
+              "sha256": "4c6bc42d068b61342ae9e1f6ce19c8191f7924cda8d0050e48fa99a962f4eb28",
+              "size": 36421638,
+              "version": "2026-12-28-4c6bc42",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAC1A4D668\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:10 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-abee3e9",
+                  "sha256": "abee3e90265d0d418f38743f3e06d93b21c19dbd6033bf6a544dbd84cbe08a3a",
+                  "size": 33893404,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-9a416fa",
                   "sha256": "9a416fa9ea1897fe7ea48603d2bf98adda2df191ff60aa623dd69b0d1516b008",
@@ -50140,12 +50206,6 @@
                   "sha256": "66ac61b9951f8b47f6be115710552fe5013dc2b65ab3de69832a9322cc42337c",
                   "size": 36364956,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-e32719a",
-                  "sha256": "e32719a655c72c758fd7600315f72a0c91cf9d18eb50fd62289223614f47ae6d",
-                  "size": 36364957,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -50157,16 +50217,22 @@
             {
               "name": "Luma-Mafia_III.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Mafia_III.zip",
-              "sha256": "113178cd20062ab0ad87526efe314acaefbee8ffa60291bb87a1f018e4dccc50",
-              "size": 36453271,
-              "version": "2026-12-27-113178c",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E8369D59C\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:12 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Mafia_III.zip",
+              "sha256": "41f12fe9b9915e861331facb21a470fd76bbca0759de4e532b36235fb41df919",
+              "size": 36453286,
+              "version": "2026-12-28-41f12fe",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABE448FE2\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:04 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-113178c",
+                  "sha256": "113178cd20062ab0ad87526efe314acaefbee8ffa60291bb87a1f018e4dccc50",
+                  "size": 36453271,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-9db2953",
                   "sha256": "9db295301d6454705615eacad09cc7915c66e3a94cecdcc4d9c9513971111d12",
@@ -50280,12 +50346,6 @@
                   "sha256": "e4cd49c7da6178125883f1fed035a2de780a5d13c66848f1381a9898b6274ea3",
                   "size": 36411347,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-6cd91fd",
-                  "sha256": "6cd91fd928ca1941e0c9346b16eb516a4661cec00f7d751876b4fc9ff0ed77c7",
-                  "size": 36411347,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -50297,16 +50357,22 @@
             {
               "name": "Luma-Mafia_II_Definitive_Edition.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Mafia_II_Definitive_Edition.zip",
-              "sha256": "7613ae80de1c88542db19a8bd59d8ee6809931e69a94de5e47ffd91706a6439d",
-              "size": 5281768,
-              "version": "2026-12-27-7613ae8",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76A9357B\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Mafia_II_Definitive_Edition.zip",
+              "sha256": "cc4409febff900659f48c4e4952b2871dc046d9f7798b6948103317c023a8ac9",
+              "size": 5281782,
+              "version": "2026-12-28-cc4409f",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2FCDA0D\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-7613ae8",
+                  "sha256": "7613ae80de1c88542db19a8bd59d8ee6809931e69a94de5e47ffd91706a6439d",
+                  "size": 5281768,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-15a748f",
                   "sha256": "15a748f1593fc104a9b05084a48cbf8207b723cfdd54bc9b191b33c927c8b5ba",
@@ -50420,12 +50486,6 @@
                   "sha256": "e9f5017b44368827e8282724ecd7d7bd672a370189d43f347c9e834795689215",
                   "size": 5241197,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-85cce46",
-                  "sha256": "85cce466107d828ab19694e99b6a923668e40dd2ddf9712957d7a36be33932ce",
-                  "size": 5241195,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -50437,16 +50497,22 @@
             {
               "name": "Luma-Mass_Effect-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Mass_Effect-x32.zip",
-              "sha256": "45644c3fff8a427d4b2591477021aa95cb5a4c392dca7f491a3d220a7c7a1834",
-              "size": 4523480,
-              "version": "2026-12-27-45644c3",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B1F2037\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:58 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Mass_Effect-x32.zip",
+              "sha256": "18424d54be4b8fb2531fda962aa96942587849c8f58386c1bb66040ea569befc",
+              "size": 4523496,
+              "version": "2026-12-28-18424d5",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2A2EA48\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-45644c3",
+                  "sha256": "45644c3fff8a427d4b2591477021aa95cb5a4c392dca7f491a3d220a7c7a1834",
+                  "size": 4523480,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-aad2242",
                   "sha256": "aad2242d9d7849e6d7c654f0b9fbc30fd260d4075ff6e6d26b6fe451a30133b4",
@@ -50560,12 +50626,6 @@
                   "sha256": "b70e8530f113410a27d1b0860f0c19077b1f63975e896e8268c9f5e29739669d",
                   "size": 4413384,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-43defd0",
-                  "sha256": "43defd0524e06da23b0d1611ae6ee1b38d706cf95b45f6acbf73309074aee868",
-                  "size": 4413385,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -50577,16 +50637,22 @@
             {
               "name": "Luma-Mass_Effect_Andromeda.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Mass_Effect_Andromeda.zip",
-              "sha256": "60fa56a2a046197404854138679b92353e4dcc0bacc14a6de517b1da140346ba",
-              "size": 129324980,
-              "version": "2026-12-27-60fa56a",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E811B11D4\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:08 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Mass_Effect_Andromeda.zip",
+              "sha256": "1e25563f10f26887af6aee7414663c081e7799e149feda9ffb46b780d10083ff",
+              "size": 131853211,
+              "version": "2026-12-28-1e25563",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABCE4067E\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:02 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-60fa56a",
+                  "sha256": "60fa56a2a046197404854138679b92353e4dcc0bacc14a6de517b1da140346ba",
+                  "size": 129324980,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-15d6fae",
                   "sha256": "15d6faeb923c272c0dc50e591d993d69eab9244630c63c2b1b80b511482335d7",
@@ -50700,12 +50766,6 @@
                   "sha256": "8eeb214c9a92199c0e94d632ae0857312d2cc077f4033ff50b0d02b70e2176a0",
                   "size": 131768868,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-af3f411",
-                  "sha256": "af3f41131e0aec10487d1a73ac970347c1030800ade917d2660bb5892dd186e1",
-                  "size": 131684858,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -50717,16 +50777,22 @@
             {
               "name": "Luma-Mass_Effect_Legendary_Edition.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Mass_Effect_Legendary_Edition.zip",
-              "sha256": "3df42fadf7ef48ac4ff84acbf358d187e1627c01aec1528c2da1a5a148a67d5e",
-              "size": 136205800,
-              "version": "2026-12-27-3df42fa",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7FFD0693\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:06 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Mass_Effect_Legendary_Edition.zip",
+              "sha256": "a1e83282e76407d29e8f3eaea3bf92de5b56407ddd96169d4e13cd7ff678430e",
+              "size": 136205815,
+              "version": "2026-12-28-a1e8328",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABCFF1134\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:02 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-3df42fa",
+                  "sha256": "3df42fadf7ef48ac4ff84acbf358d187e1627c01aec1528c2da1a5a148a67d5e",
+                  "size": 136205800,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-fb8a2d0",
                   "sha256": "fb8a2d03f2134c3aa5a9a5a47d6c8a11b90565a3bdd125d67fd8f21eb9c22fd1",
@@ -50773,16 +50839,22 @@
             {
               "name": "Luma-Medal_of_Honor_Airborne-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Medal_of_Honor_Airborne-x32.zip",
-              "sha256": "7f10d382308648ba0bd6ca88e8c9f78ca005628ccd2cbe8bf1f44b71c2730a5b",
-              "size": 4524151,
-              "version": "2026-12-27-7f10d38",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E767F9549\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:50 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Medal_of_Honor_Airborne-x32.zip",
+              "sha256": "224d0ebe14d10d348197a88c9b9669158b2c1ec8522560beec9cf458c100c40c",
+              "size": 4524166,
+              "version": "2026-12-28-224d0eb",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB262772A\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:44 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-7f10d38",
+                  "sha256": "7f10d382308648ba0bd6ca88e8c9f78ca005628ccd2cbe8bf1f44b71c2730a5b",
+                  "size": 4524151,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-7a0039f",
                   "sha256": "7a0039fd291b09da76cf57828b783743a11347c79e99942504c6b7083024e3f7",
@@ -50896,12 +50968,6 @@
                   "sha256": "33ad86545fe34328291e29759a327cfb5670f1f55b535a6094192746034871cb",
                   "size": 4414727,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-fb31cc4",
-                  "sha256": "fb31cc4d318db35a41a9e3410085979aa33f8df46951f77cb043298b699cfa94",
-                  "size": 4414725,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -50913,16 +50979,22 @@
             {
               "name": "Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip",
-              "sha256": "cb8730badf96cdbdc20c930435b2c6e15fa29cafbd7501d1af4d2641537c242a",
-              "size": 5363685,
-              "version": "2026-12-27-cb8730b",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76A458FD\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip",
+              "sha256": "8e53eb125218eb382d230b89c3953ae031bcf3e8fe3ece4f079cc2faad09e234",
+              "size": 5363701,
+              "version": "2026-12-28-8e53eb1",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2C01579\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-cb8730b",
+                  "sha256": "cb8730badf96cdbdc20c930435b2c6e15fa29cafbd7501d1af4d2641537c242a",
+                  "size": 5363685,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-f37f6d5",
                   "sha256": "f37f6d5237b9ff7b40f4b18b3aa8e8ef325bf712bc3131eaa4f7cad8badb4f77",
@@ -51036,12 +51108,6 @@
                   "sha256": "5da5c5c6d31c30504797ee33f407fc93bbb6d5111aadd8508feca457f16b6047",
                   "size": 5280587,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-cf014f1",
-                  "sha256": "cf014f12a8b3be3759253ac998ad95eda5b9a45a42e0068dce409db6bcdd3caf",
-                  "size": 5280587,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -51053,16 +51119,22 @@
             {
               "name": "Luma-Metal_Gear_Solid_V_The_Phantom_Pain.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Metal_Gear_Solid_V_The_Phantom_Pain.zip",
-              "sha256": "02e22052204f824edae49d176dfa2a6c02ff460b848d463c22cea27943bc9460",
-              "size": 69382077,
-              "version": "2026-12-27-02e2205",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E843FB765\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:14 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Metal_Gear_Solid_V_The_Phantom_Pain.zip",
+              "sha256": "c1c1a5e09cea29ac4e6833d7283c5a13489b5370dd8553b6c1ef9b8cb0b7c458",
+              "size": 71910310,
+              "version": "2026-12-28-c1c1a5e",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAC068CF95\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:08 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-02e2205",
+                  "sha256": "02e22052204f824edae49d176dfa2a6c02ff460b848d463c22cea27943bc9460",
+                  "size": 69382077,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-a6aaa36",
                   "sha256": "a6aaa36c82feb283c9cbb20d5ae4080b69937e0dcb92633cee1a57f8db9a25db",
@@ -51176,12 +51248,6 @@
                   "sha256": "f4d5e741df35f3f17017c5b6bdf58b8752778bcba58f78bcb05b906d1bfb1e20",
                   "size": 71868318,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-c7c893b",
-                  "sha256": "c7c893bbe32e9971fb9ec79fd6fdf3f2f3d2bdd8644d40025b32016a3a449ca4",
-                  "size": 71868319,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -51193,16 +51259,22 @@
             {
               "name": "Luma-Metaphor_ReFantazio.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Metaphor_ReFantazio.zip",
-              "sha256": "f7e3dcfecb30917be32e19bbd6364773977adbdfb4dd973b82ae4fbace3f19e2",
-              "size": 37504401,
-              "version": "2026-12-27-f7e3dcf",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B6832EA\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:59 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Metaphor_ReFantazio.zip",
+              "sha256": "1ae8b468efa785a44562898dc21b703a5312b94fdbdf873a366127b323498b77",
+              "size": 37504414,
+              "version": "2026-12-28-1ae8b46",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABDC9A89C\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:04 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-f7e3dcf",
+                  "sha256": "f7e3dcfecb30917be32e19bbd6364773977adbdfb4dd973b82ae4fbace3f19e2",
+                  "size": 37504401,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-6fe4cec",
                   "sha256": "6fe4cec71efa11781324eb9aa7977e714d5efe2ce6c899cad9cf26f02596af1e",
@@ -51316,12 +51388,6 @@
                   "sha256": "8af62a2573a33869d3dd6daab748edf03c75a8cb80e1f0710e757e7b712b71a4",
                   "size": 37460602,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-686cbbf",
-                  "sha256": "686cbbfb0fc1559693460e0cb1538ad28e3d25c19c47736851f39d16a3570515",
-                  "size": 37460601,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -51333,16 +51399,22 @@
             {
               "name": "Luma-Metro_Redux.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Metro_Redux.zip",
-              "sha256": "c104f06f686888abc8aad2217f05122ebf92ca0aa60854d1d5c373a44338e2ad",
-              "size": 5272484,
-              "version": "2026-12-27-c104f06",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7A0F4B03\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:56 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Metro_Redux.zip",
+              "sha256": "0b7bff244ef3b71615465e6581ace711ed587c67710850ba0f95d51bd37e7266",
+              "size": 5272500,
+              "version": "2026-12-28-0b7bff2",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2A2EA48\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-c104f06",
+                  "sha256": "c104f06f686888abc8aad2217f05122ebf92ca0aa60854d1d5c373a44338e2ad",
+                  "size": 5272484,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-a09f650",
                   "sha256": "a09f65035081762d1eff332aa7d727ce4fa898bc15842d4ed946d2c39dbee92c",
@@ -51456,12 +51528,6 @@
                   "sha256": "fa52a158d949966383cb570aac81d80856474ad5ea7138f5adbda4e52a287055",
                   "size": 5231762,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-d57e1c1",
-                  "sha256": "d57e1c1eb0f9229f20877c5206d176d830679fd7a29c37edb40694823be20237",
-                  "size": 5231762,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -51473,16 +51539,22 @@
             {
               "name": "Luma-Middle-earth_Shadow_of_Mordor.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Middle-earth_Shadow_of_Mordor.zip",
-              "sha256": "ad63d0d6b82cd38a5d0a605de672627fd9a888075b3662b422b5f38d24fc83e7",
-              "size": 2741290,
-              "version": "2026-12-27-ad63d0d",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E75E1C7B2\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:49 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Middle-earth_Shadow_of_Mordor.zip",
+              "sha256": "1b06ae00e5aa8266b9929fcc20bb4f7ac6b4f14d188d2c30012d9f4fabb9dff3",
+              "size": 5269524,
+              "version": "2026-12-28-1b06ae0",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2AA5BFC\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-ad63d0d",
+                  "sha256": "ad63d0d6b82cd38a5d0a605de672627fd9a888075b3662b422b5f38d24fc83e7",
+                  "size": 2741290,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-bb12f6c",
                   "sha256": "bb12f6cc16c72849007105fdf2315657b5efd7f0cdeb460756acc4609c11ba4d",
@@ -51529,16 +51601,22 @@
             {
               "name": "Luma-Middle-earth_Shadow_of_War.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Middle-earth_Shadow_of_War.zip",
-              "sha256": "9bcfc15dcab840bda1e479ddf4ab8e06c8e34c53448dcdb5642e570c78993dc9",
-              "size": 37315826,
-              "version": "2026-12-27-9bcfc15",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E807D65B1\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:07 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Middle-earth_Shadow_of_War.zip",
+              "sha256": "c2466e7cec69607edf912b9732d954f3dcfe6a55f81f2b4f51a8bb53e8d4aa38",
+              "size": 37315837,
+              "version": "2026-12-28-c2466e7",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB7B9FEAF\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:53 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-9bcfc15",
+                  "sha256": "9bcfc15dcab840bda1e479ddf4ab8e06c8e34c53448dcdb5642e570c78993dc9",
+                  "size": 37315826,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-34cb76e",
                   "sha256": "34cb76ea8dedc7165191d51f2db7119bd4f83d6f50bb8bf50cd400d1583c8306",
@@ -51652,12 +51730,6 @@
                   "sha256": "0b18777789a50e7e6eb49194a7b9c5029bf6991adf3b0daa050039f13b3b3c58",
                   "size": 37272465,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-c5a5a88",
-                  "sha256": "c5a5a886300a03e117369694a5dc10152224027e0706008cbdb3ece36d306ad6",
-                  "size": 37272464,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -51669,16 +51741,22 @@
             {
               "name": "Luma-Mirror.s_Edge_Catalyst.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Mirror.s_Edge_Catalyst.zip",
-              "sha256": "bf1245cab2dc38a0eab09101efd656615f1d4518e9dee3449988dd583939fbab",
-              "size": 5246330,
-              "version": "2026-12-27-bf1245c",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E772BE6D3\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:52 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Mirror.s_Edge_Catalyst.zip",
+              "sha256": "b0ec128ff1d05b511211106c945d4e2a58ab0fc9c03f29332f454a4e20fe754b",
+              "size": 5246344,
+              "version": "2026-12-28-b0ec128",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB3212920\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:46 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-bf1245c",
+                  "sha256": "bf1245cab2dc38a0eab09101efd656615f1d4518e9dee3449988dd583939fbab",
+                  "size": 5246330,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-642264a",
                   "sha256": "642264a0ba12ec8c8da3272778fd9955a2e7b33a63dd833e44bd5621cae9e6ae",
@@ -51792,12 +51870,6 @@
                   "sha256": "356026eee2dd0ddf0f44a611472ffec867094d7e951ae961b676bbcd8c1878ce",
                   "size": 5208010,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-86450fc",
-                  "sha256": "86450fcd2b8b0e7a7ca6cd88c16fa0a3a5436d67e0e0f073d7d5ed500113b06e",
-                  "size": 5208008,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -51809,16 +51881,22 @@
             {
               "name": "Luma-Monster_Hunter_World.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Monster_Hunter_World.zip",
-              "sha256": "780200a3556ef56064db285782767b4d4df98d1b098723522808760a9fec222d",
-              "size": 33878720,
-              "version": "2026-12-27-780200a",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B0F1592\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:58 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Monster_Hunter_World.zip",
+              "sha256": "8870d979245248c9b3ac94c11c9aa5c5e945b2b056ef2571caa009ecdf1b44e7",
+              "size": 36406952,
+              "version": "2026-12-28-8870d97",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB7268BE4\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:52 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-780200a",
+                  "sha256": "780200a3556ef56064db285782767b4d4df98d1b098723522808760a9fec222d",
+                  "size": 33878720,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-01546fd",
                   "sha256": "01546fdabb74ec203cbd9898b2d648e7766fb9858e85575fa56236dbf3334005",
@@ -51932,12 +52010,6 @@
                   "sha256": "69ad5462fb61d23c690e32277bd9a8cf8c2fb3a0d066f9d3cd0e77f55adb32f7",
                   "size": 36362081,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-1831f31",
-                  "sha256": "1831f317c1d7a423a84c4fd0aacae7b310f8e4819fa9d075ea22f7f2b1ce50fb",
-                  "size": 36362081,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -51949,16 +52021,22 @@
             {
               "name": "Luma-Mortal_Kombat_11.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Mortal_Kombat_11.zip",
-              "sha256": "5d1e216661450404beb03bfcf8da43b143b8a2fa4054c7766e0930c2702b5786",
-              "size": 36395186,
-              "version": "2026-12-27-5d1e216",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E82FE469C\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:11 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Mortal_Kombat_11.zip",
+              "sha256": "42889434a8a2f5e266de71b8dd8dc2e0fd3469a2d849b06c40ed96266dbc37cc",
+              "size": 36395200,
+              "version": "2026-12-28-4288943",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB6D0686B\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:52 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-5d1e216",
+                  "sha256": "5d1e216661450404beb03bfcf8da43b143b8a2fa4054c7766e0930c2702b5786",
+                  "size": 36395186,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-4a0d760",
                   "sha256": "4a0d760168fbc6ddc2f6651d097a2b6bcb0efe0b4ed9a1af3847b00f9ec91902",
@@ -52072,12 +52150,6 @@
                   "sha256": "13cc85d40b09ef6d6889fe473abdca1d3e395252d5db26e8116066e1256bfc9f",
                   "size": 36350482,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-4b3cc12",
-                  "sha256": "4b3cc12bc795e624998f7e96ad35b2f7a51b56161bacfd0accf140a70ce49ec6",
-                  "size": 36350482,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -52089,16 +52161,22 @@
             {
               "name": "Luma-Need_for_Speed_2016.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Need_for_Speed_2016.zip",
-              "sha256": "d60a133340e49e000427e826e66f39a093706d68507b0d8d645bcf34ef7156a7",
-              "size": 131725520,
-              "version": "2026-12-27-d60a133",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7FB31601\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:06 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Need_for_Speed_2016.zip",
+              "sha256": "98260bc9ba423b0a072fcf6af79c83905d36394cccbf4fc9ddaee2e9c2b76a01",
+              "size": 131725538,
+              "version": "2026-12-28-98260bc",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABCBBA862\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:02 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-d60a133",
+                  "sha256": "d60a133340e49e000427e826e66f39a093706d68507b0d8d645bcf34ef7156a7",
+                  "size": 131725520,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-607bd1a",
                   "sha256": "607bd1a565993f8bd2b346c21e54348e4741d42db87af9d867b0c5433298eb6b",
@@ -52193,16 +52271,22 @@
             {
               "name": "Luma-Need_For_Speed_Rivals.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Need_For_Speed_Rivals.zip",
-              "sha256": "47784d069f945b319f88a0772b108630470fb4331bcaf32c34541d195232e7dd",
-              "size": 2738066,
-              "version": "2026-12-27-47784d0",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E75C731C5\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:49 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Need_For_Speed_Rivals.zip",
+              "sha256": "84053663e0b07738b479772e55e2cc5fc0e991dd00bca3183db0cce648712554",
+              "size": 5266299,
+              "version": "2026-12-28-8405366",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB62601C4\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:51 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-47784d0",
+                  "sha256": "47784d069f945b319f88a0772b108630470fb4331bcaf32c34541d195232e7dd",
+                  "size": 2738066,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-cea59e7",
                   "sha256": "cea59e7f26db1fc3ff9430d39abc9636bfefeb42867274fe492cf541935a62fb",
@@ -52249,16 +52333,22 @@
             {
               "name": "Luma-NieR_Automata.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-NieR_Automata.zip",
-              "sha256": "62bb57f53ff3561fd5197806aa36dc7545fb78e60c8d79c4ca53f8089720cce3",
-              "size": 5246877,
-              "version": "2026-12-27-62bb57f",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76D2FC94\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-NieR_Automata.zip",
+              "sha256": "b1f6f5c38d4c2217c30ebd5a828432e894e7e31df7daa17bd9c697b225305450",
+              "size": 5246891,
+              "version": "2026-12-28-b1f6f5c",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2A46F38\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-62bb57f",
+                  "sha256": "62bb57f53ff3561fd5197806aa36dc7545fb78e60c8d79c4ca53f8089720cce3",
+                  "size": 5246877,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-4912bdd",
                   "sha256": "4912bdde0eb7e44d762efa5b61fa405b03348c3b9a740b161f8d321cf0819df5",
@@ -52372,12 +52462,6 @@
                   "sha256": "decb6839be02c1f8c5657fe6c3dcd53eab134afc3d52100165a633f9c4f38010",
                   "size": 5208591,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-f570c40",
-                  "sha256": "f570c403ed13f408f1cb213c014f6899695faef263ec5dcdf9c49c777c082a29",
-                  "size": 5208590,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -52389,16 +52473,22 @@
             {
               "name": "Luma-NieR_Replicant.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-NieR_Replicant.zip",
-              "sha256": "d4a2c1bf9a5da4dbbd7140368da56d9296e01dcafbcb5ba1c1801067f0bf4554",
-              "size": 37330394,
-              "version": "2026-12-27-d4a2c1b",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E847D6142\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:14 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-NieR_Replicant.zip",
+              "sha256": "5c659a4171ddc10fe72a7dee32665c2d5eff92378a6b73f5ff2c8e32595ff436",
+              "size": 37330409,
+              "version": "2026-12-28-5c659a4",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB7162399\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:52 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-d4a2c1b",
+                  "sha256": "d4a2c1bf9a5da4dbbd7140368da56d9296e01dcafbcb5ba1c1801067f0bf4554",
+                  "size": 37330394,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-2814ccf",
                   "sha256": "2814ccfed345027a19db1618dbca4fd09ce0967b95806183abac4a93c0718008",
@@ -52512,12 +52602,6 @@
                   "sha256": "aec755a092e070afb37961f44d1ab48e144ad951267a24969315f22d24ff8017",
                   "size": 37287034,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-1a784fe",
-                  "sha256": "1a784fe0cafee1d4d53a332061e0fcf21cc215388e4c81861237cd5c378ad788",
-                  "size": 37287036,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -52529,16 +52613,22 @@
             {
               "name": "Luma-Nioh.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Nioh.zip",
-              "sha256": "bb3895ea9d21813b129462793692fdee68bd1cda5c952933954661d22bce1459",
-              "size": 2743468,
-              "version": "2026-12-27-bb3895e",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E75D2BD7F\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:49 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Nioh.zip",
+              "sha256": "9e1f6568a0d4f44dcb7deaff347cfcc5419f4117495be3f1aaa462bc2dd61796",
+              "size": 5271702,
+              "version": "2026-12-28-9e1f656",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2AD8CAF\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-bb3895e",
+                  "sha256": "bb3895ea9d21813b129462793692fdee68bd1cda5c952933954661d22bce1459",
+                  "size": 2743468,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-6a84da2",
                   "sha256": "6a84da24a2d6b9eb24e67075591c10348b2c25a9678c548b38f43b4ced3c7105",
@@ -52652,12 +52742,6 @@
                   "sha256": "af60e6e22369926065f1cedf57a986cf159770827e689e22bcae343c611a261f",
                   "size": 5217822,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-a3ae15f",
-                  "sha256": "a3ae15f78e5b933549f4cd4bc00220ce17874568fe2b46917302e9e5f9c3abb6",
-                  "size": 5217822,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -52669,16 +52753,22 @@
             {
               "name": "Luma-Persona_5_Royal.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Persona_5_Royal.zip",
-              "sha256": "9f0e43f8501bf8ece262aef404dfb89004516f3c3844bcc4ae5f539cb79dc09f",
-              "size": 37299909,
-              "version": "2026-12-27-9f0e43f",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B4127EB\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:58 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Persona_5_Royal.zip",
+              "sha256": "be02aabf5583e2441959b267e00a21e624d558fea469579a388283d123c6d24f",
+              "size": 37299923,
+              "version": "2026-12-28-be02aab",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB71781A1\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:52 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-9f0e43f",
+                  "sha256": "9f0e43f8501bf8ece262aef404dfb89004516f3c3844bcc4ae5f539cb79dc09f",
+                  "size": 37299909,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-b46e145",
                   "sha256": "b46e145dd5faac43855a5a09869e008bc7f394985502d4282417332236a44798",
@@ -52792,12 +52882,6 @@
                   "sha256": "f6d756552edd1741034242551170016054316df3e17c609a6aa3dc2f20bc1911",
                   "size": 37254415,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-44d8c00",
-                  "sha256": "44d8c0033f4aa6eaef064726466a2dcb5d4503b08e49eabf3352883eb60eaadd",
-                  "size": 37254415,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -52809,16 +52893,22 @@
             {
               "name": "Luma-Prey.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Prey.zip",
-              "sha256": "44ccb6c3645d523af98fe7248503824928e4a9d6975d05431330b1e6399835fd",
-              "size": 37660219,
-              "version": "2026-12-27-44ccb6c",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E8538DF95\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:15 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Prey.zip",
+              "sha256": "5e292a9c6bcbe3e77ea46162670427c0eeb065c03c310b61b52f58e0d0899ca2",
+              "size": 37660234,
+              "version": "2026-12-28-5e292a9",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABCF8D69E\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:02 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-44ccb6c",
+                  "sha256": "44ccb6c3645d523af98fe7248503824928e4a9d6975d05431330b1e6399835fd",
+                  "size": 37660219,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-e7505d2",
                   "sha256": "e7505d2ecfab086703cb8cfad73fa70233cafa8254371bb60599c1ca7afd1492",
@@ -52865,16 +52955,22 @@
             {
               "name": "Luma-Project_Diva_Mega_Mix.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Project_Diva_Mega_Mix.zip",
-              "sha256": "a734b4424cc1a5088a70b761ca54350bb6370a3505e2f38774b5e31e1e52afef",
-              "size": 2947316,
-              "version": "2026-12-27-a734b44",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7602238F\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:50 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Project_Diva_Mega_Mix.zip",
+              "sha256": "c6caf93544dff17052797ed0c8f17c0c3021e5a961d622af396fdee53a381e75",
+              "size": 5475550,
+              "version": "2026-12-28-c6caf93",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2A3D3AB\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-a734b44",
+                  "sha256": "a734b4424cc1a5088a70b761ca54350bb6370a3505e2f38774b5e31e1e52afef",
+                  "size": 2947316,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-45af5ad",
                   "sha256": "45af5add41c1da1aa96516cf76c0c72fb5bd0321d044922e0b6db4ca0359f59d",
@@ -52988,12 +53084,6 @@
                   "sha256": "220faec9aab07c2eb11777c57c5b2a47961bb0b97da694c46cfb6474755382a0",
                   "size": 5387187,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-3fa4259",
-                  "sha256": "3fa4259695bfd5006981ae1d10c06977c9afa769fb8e08132685433a84a5d69a",
-                  "size": 5387187,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -53005,16 +53095,22 @@
             {
               "name": "Luma-Quantum_Break.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Quantum_Break.zip",
-              "sha256": "582be1a6d2ae5ba6a0902a4d30a479a42571ccd0b41fe6f3e9b6d1e50d0e4014",
-              "size": 37328737,
-              "version": "2026-12-27-582be1a",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7B37BCA2\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:58 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Quantum_Break.zip",
+              "sha256": "1f92dce87f6cc60fe8c7a0be5bcab99a66c2d6bb9424689fb053b6298976a456",
+              "size": 37328752,
+              "version": "2026-12-28-1f92dce",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB7A9BD4A\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:53 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-582be1a",
+                  "sha256": "582be1a6d2ae5ba6a0902a4d30a479a42571ccd0b41fe6f3e9b6d1e50d0e4014",
+                  "size": 37328737,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-b61225c",
                   "sha256": "b61225c2b6195029dc11f4e1bef5894bb1ec72e5196d851bf10c447433d41840",
@@ -53128,12 +53224,6 @@
                   "sha256": "83cf899d4b00cc3e4ae184879726b1886d96acf3a512c169e3fd112f3c556c1f",
                   "size": 37287682,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-ee7585b",
-                  "sha256": "ee7585bbab96ce00ade5655d3284dea9c87928a84c2d3964514eac6478477e05",
-                  "size": 37287684,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -53145,16 +53235,22 @@
             {
               "name": "Luma-Saints_Row_The_Third_Remastered.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Saints_Row_The_Third_Remastered.zip",
-              "sha256": "612236ee0f874292d117300fd54575398d7b2834d7fa322056bd76360fde7747",
-              "size": 72006261,
-              "version": "2026-12-27-612236e",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7CF401D2\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:01 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Saints_Row_The_Third_Remastered.zip",
+              "sha256": "902a1aa13237276852a2fe935d6dd460b1c0c158fc82e2c1d29c2d0e43c44f98",
+              "size": 72006269,
+              "version": "2026-12-28-902a1aa",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB8AB0BEE\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:55 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-612236e",
+                  "sha256": "612236ee0f874292d117300fd54575398d7b2834d7fa322056bd76360fde7747",
+                  "size": 72006261,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-8905b5b",
                   "sha256": "8905b5baa924599a696b171c463ae31b05f4fcf6f51c41dadc0423c4f5121587",
@@ -53268,12 +53364,6 @@
                   "sha256": "c04bf77ae21b54f5378631b55440aac40212829a8a384b2f8c2e8c7f625c6b8b",
                   "size": 37299814,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-540e319",
-                  "sha256": "540e319d151074a32299baf8352cf1bee12cd9a86f586ce5a39d3f49f7d4d69d",
-                  "size": 37299814,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -53285,16 +53375,22 @@
             {
               "name": "Luma-Sekiro.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Sekiro.zip",
-              "sha256": "0893ca6d5b7aaaa4b692223666cd4e3f7d80a12cae32a89d54bd46a742578cf3",
-              "size": 3630094,
-              "version": "2026-12-27-0893ca6",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7843BB59\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:53 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Sekiro.zip",
+              "sha256": "7d231ecbe435076b40d7d3028b3a2813b9f7cf01b04cc713f4d49ce1f3ffa31e",
+              "size": 6158329,
+              "version": "2026-12-28-7d231ec",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB29CFD8A\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-0893ca6",
+                  "sha256": "0893ca6d5b7aaaa4b692223666cd4e3f7d80a12cae32a89d54bd46a742578cf3",
+                  "size": 3630094,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-6e465ab",
                   "sha256": "6e465ab742bad3765a8488bf54301625dabce138a7017389703355346ddc496e",
@@ -53408,12 +53504,6 @@
                   "sha256": "3504b247be63676141b758542cfaf9761955b3a8e1cfd9461326b98ebf3281ce",
                   "size": 6117200,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-5484c6c",
-                  "sha256": "5484c6c8abf2e69ce37e3056c7f81e6cbd26180ad035640d4b7b35b8e7015838",
-                  "size": 6117193,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -53425,16 +53515,22 @@
             {
               "name": "Luma-Shenmue_I_._II.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Shenmue_I_._II.zip",
-              "sha256": "208b7bb50e43749f6f128eab8e84ab11af76aea96eda1bc402321874e058fb6e",
-              "size": 5258874,
-              "version": "2026-12-27-208b7bb",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E769BB035\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Shenmue_I_._II.zip",
+              "sha256": "bf9ca662ed098cee6b5ec5a44f1619655f8adbd83b2d48ee2282cc4258410753",
+              "size": 5258888,
+              "version": "2026-12-28-bf9ca66",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2BB1209\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-208b7bb",
+                  "sha256": "208b7bb50e43749f6f128eab8e84ab11af76aea96eda1bc402321874e058fb6e",
+                  "size": 5258874,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-3e04350",
                   "sha256": "3e04350dcf3a4332544bc20424e928c196f87fcb532a8622bac2b9c3a2e61811",
@@ -53548,12 +53644,6 @@
                   "sha256": "4daa3c3f033142a2492e4522f9317960eacb611dcc09db47eee93e4cdfa4d49a",
                   "size": 5220355,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-898e682",
-                  "sha256": "898e6826a9b9a596be61b04666629080eb2930872707a6de5b74dad31685b9eb",
-                  "size": 5220352,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -53565,16 +53655,22 @@
             {
               "name": "Luma-Strider.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Strider.zip",
-              "sha256": "dc5a46c85251ffeb2a80898400bcd594affd9908a7569f15baffe1ff60950057",
-              "size": 5265397,
-              "version": "2026-12-27-dc5a46c",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76B583B6\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Strider.zip",
+              "sha256": "eae09d7daea943f66ecc7370f19b66adfae3d8718aa750d818a04eb39fdbdabb",
+              "size": 5265412,
+              "version": "2026-12-28-eae09d7",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2C2AA99\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-dc5a46c",
+                  "sha256": "dc5a46c85251ffeb2a80898400bcd594affd9908a7569f15baffe1ff60950057",
+                  "size": 5265397,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-1a82374",
                   "sha256": "1a8237428b293e6ff55cc29555bfb4b7bed0ef195d66458383a6d2fd6725bf16",
@@ -53633,16 +53729,22 @@
             {
               "name": "Luma-Sunset_Overdrive.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Sunset_Overdrive.zip",
-              "sha256": "d267160e4942a349e8587e4f075000e495e72de1f65487902619634ed6333adc",
-              "size": 34856386,
-              "version": "2026-12-27-d267160",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7AD8D396\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:58 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Sunset_Overdrive.zip",
+              "sha256": "eee716749a1f21706659072ef29dcc6bda7b8ec95c4da26c241e6c761703425c",
+              "size": 37384620,
+              "version": "2026-12-28-eee7167",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB97DAAC0\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:56 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-d267160",
+                  "sha256": "d267160e4942a349e8587e4f075000e495e72de1f65487902619634ed6333adc",
+                  "size": 34856386,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-43e1aa9",
                   "sha256": "43e1aa9e8ffa6ea04af0221db30594f8ced367d8846bfa70559ca871f1f3c066",
@@ -53756,12 +53858,6 @@
                   "sha256": "0ef0fc1b6f7f4518e75770cbc84094b1ff202dba3b471f86e00ded9ad94e6ec5",
                   "size": 37297720,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-ac24a21",
-                  "sha256": "ac24a21c2338b30503763cb7854c958659074121e535e3eb45805c1e85ed4dd3",
-                  "size": 37297720,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -53773,16 +53869,22 @@
             {
               "name": "Luma-System_Shock_2_25th_Anniversary_Remaster.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-System_Shock_2_25th_Anniversary_Remaster.zip",
-              "sha256": "a7c1d966454f43a3d25f2c31b27993de8706628db3b9e7766bb2ba83b445fceb",
-              "size": 5307340,
-              "version": "2026-12-27-a7c1d96",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E768313C8\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:50 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-System_Shock_2_25th_Anniversary_Remaster.zip",
+              "sha256": "9420fc6a9c7a4f1da8c3c8f84f43105475eb138493926c79701e8d2b1a3ab049",
+              "size": 5307355,
+              "version": "2026-12-28-9420fc6",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB28A8308\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-a7c1d96",
+                  "sha256": "a7c1d966454f43a3d25f2c31b27993de8706628db3b9e7766bb2ba83b445fceb",
+                  "size": 5307340,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-a62403b",
                   "sha256": "a62403b939c86c195a842924dd3f8c40cb67948b5bf65524e5885431626393ad",
@@ -53877,16 +53979,22 @@
             {
               "name": "Luma-The_Evil_Within_2.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-The_Evil_Within_2.zip",
-              "sha256": "e2a3f7ce893d9ca56cb469dca0aec5ff3e6aa00def3b2accc796bd4b67986c40",
-              "size": 36400893,
-              "version": "2026-12-27-e2a3f7c",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7D2F4168\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:02 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-The_Evil_Within_2.zip",
+              "sha256": "c3a890ba1f43397366802593d17da49e9cc500b599b90de2e202f3a24c877b3e",
+              "size": 36400908,
+              "version": "2026-12-28-c3a890b",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABB2E8334\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:59 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-e2a3f7c",
+                  "sha256": "e2a3f7ce893d9ca56cb469dca0aec5ff3e6aa00def3b2accc796bd4b67986c40",
+                  "size": 36400893,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-5857322",
                   "sha256": "58573222b96aa5e6b71e32547aa690ba1577073ead2add10d875b0332dcf9037",
@@ -54000,12 +54108,6 @@
                   "sha256": "b2397261a5103300ffaec57e9b5f7a07eaafcbedc4d0ef878533e790840034dc",
                   "size": 36355854,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-ec6db53",
-                  "sha256": "ec6db535964660ec1a5e1807c2f4143719d7910dd732e747d4b9839cde7dc548",
-                  "size": 36355857,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -54017,16 +54119,22 @@
             {
               "name": "Luma-The_Witcher_2-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-The_Witcher_2-x32.zip",
-              "sha256": "11c8a733b84807204a0c03ce2c50a7abf1a0d770e10d12ff2a2ac45e8e1ede5d",
-              "size": 4530298,
-              "version": "2026-12-27-11c8a73",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7A7551F5\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:57 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-The_Witcher_2-x32.zip",
+              "sha256": "dedaf9c53bcb389e8e9859693263c0853279b86f079802707728f097005c7400",
+              "size": 4530314,
+              "version": "2026-12-28-dedaf9c",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB269E8DE\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:44 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-11c8a73",
+                  "sha256": "11c8a733b84807204a0c03ce2c50a7abf1a0d770e10d12ff2a2ac45e8e1ede5d",
+                  "size": 4530298,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-65f18a3",
                   "sha256": "65f18a3272080d647cd48fff3191a4b5a3d284650411e1996b77952b1fa743c8",
@@ -54140,12 +54248,6 @@
                   "sha256": "6320198de7d71e453f79b8b00e72dc68dc381b4fd537c726552acb1440b348cc",
                   "size": 4420484,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-c0d6e60",
-                  "sha256": "c0d6e603b21f16469358d02f6ec1d4fb5c0a34baf13eb8d20a7aa186beb000f8",
-                  "size": 4420484,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -54157,16 +54259,22 @@
             {
               "name": "Luma-The_Wolf_Among_Us_Remastered.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-The_Wolf_Among_Us_Remastered.zip",
-              "sha256": "b9b47403bd72b8f8a320153beee0b98cbc6388d8f74d29cfa9e7ac7f6ee580c2",
-              "size": 129216840,
-              "version": "2026-12-27-b9b4740",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7FAF9782\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:06 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-The_Wolf_Among_Us_Remastered.zip",
+              "sha256": "ca1b86217d5cf5d944437b030c833c4ada8e757b11ffbfde25365eb05374089e",
+              "size": 131745075,
+              "version": "2026-12-28-ca1b862",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABBE5BA5A\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:00 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-b9b4740",
+                  "sha256": "b9b47403bd72b8f8a320153beee0b98cbc6388d8f74d29cfa9e7ac7f6ee580c2",
+                  "size": 129216840,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-e32894c",
                   "sha256": "e32894c6c52f2e99c2c74cefd4f76d59d312a5b7987d96fd2b047072a99e4cd1",
@@ -54255,16 +54363,22 @@
             {
               "name": "Luma-Thief_.2014.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Thief_.2014.zip",
-              "sha256": "5a4f0c51ee44d5cda21f4be0eb3d1eac39b41cf8d06c9ce4e9bf731fa37e1e43",
-              "size": 5307857,
-              "version": "2026-12-27-5a4f0c5",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E767E5E2F\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:50 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Thief_.2014.zip",
+              "sha256": "28b6572d8dfeb1e95fc8ace38bef864200568ba133af8524202ec6674938f08d",
+              "size": 5307872,
+              "version": "2026-12-28-28b6572",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2B2693C\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-5a4f0c5",
+                  "sha256": "5a4f0c51ee44d5cda21f4be0eb3d1eac39b41cf8d06c9ce4e9bf731fa37e1e43",
+                  "size": 5307857,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-42671b3",
                   "sha256": "42671b3128a9d17c9068811e7ef1aa1e0efbf710e9f3ccb0f11ac0ee45b5a5b4",
@@ -54378,12 +54492,6 @@
                   "sha256": "45c1a2ebc70bc0b7688c8e787b1cec901e8c0e8e18e33bdc7487ac6bf013276c",
                   "size": 5265186,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-823741b",
-                  "sha256": "823741b29d366c49a92a767bd4451709fb2e32f4588b93e5cd386ab5af660487",
-                  "size": 5265186,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -54395,16 +54503,22 @@
             {
               "name": "Luma-Thumper.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Thumper.zip",
-              "sha256": "dd59706abe6ad50a2cfa25161eee82199586404354dc4f9052fa782299a698f2",
-              "size": 5269096,
-              "version": "2026-12-27-dd59706",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E767DC29E\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:50 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Thumper.zip",
+              "sha256": "9c74c0c00252ea3f8cbc745835233add2d2f63c5958cfa565d7993ad6c215184",
+              "size": 5269111,
+              "version": "2026-12-28-9c74c0c",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB389C4B4\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:46 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-dd59706",
+                  "sha256": "dd59706abe6ad50a2cfa25161eee82199586404354dc4f9052fa782299a698f2",
+                  "size": 5269096,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-175de76",
                   "sha256": "175de76e7ebf338da3fa44f9ca2d23e42ce7f653acea716901c360c6ceb1bb6c",
@@ -54518,12 +54632,6 @@
                   "sha256": "5316133212ec87b736937acaaca5948f26ed81e61f8d927d13596b1734bc9f1e",
                   "size": 5228574,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-e2cdf93",
-                  "sha256": "e2cdf9340f21942b2d15c5f6e3c51b937b27ec5acad9e7c049d7cfedac317b9f",
-                  "size": 5228575,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -54535,16 +54643,22 @@
             {
               "name": "Luma-Titanfall_2.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Titanfall_2.zip",
-              "sha256": "e5b96607e8fe812e46dd12760c891613fc9869033857f5f61ae3fb4bd0c8a82a",
-              "size": 2717625,
-              "version": "2026-12-27-e5b9660",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E75D96CAC\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:49 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Titanfall_2.zip",
+              "sha256": "7a556b31023f77c7f008f6ccdf1864549342f1cfb435cd33fed250fe831c6ca8",
+              "size": 5245860,
+              "version": "2026-12-28-7a556b3",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2A8894B\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-e5b9660",
+                  "sha256": "e5b96607e8fe812e46dd12760c891613fc9869033857f5f61ae3fb4bd0c8a82a",
+                  "size": 2717625,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-8177f27",
                   "sha256": "8177f27a25350b041ea447bf4f026875c50a4a42198609d34b1f67d2b2725a88",
@@ -54658,12 +54772,6 @@
                   "sha256": "450df93ce6b5b6c0522a36a0717457c1b9eb94c9b59c432a7d63bb0f7f9e9ed9",
                   "size": 5207201,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-24145cf",
-                  "sha256": "24145cf2f2fd80cdc9346b62f65ce89b56879e716d5acb85a11e41e3f6fe0b79",
-                  "size": 5207201,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -54675,16 +54783,22 @@
             {
               "name": "Luma-Trine_5.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Trine_5.zip",
-              "sha256": "df6f8d63c80967136a61da2dc23116bf10a74036240639baa8b48086298a622b",
-              "size": 5270765,
-              "version": "2026-12-27-df6f8d6",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76980AC2\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Trine_5.zip",
+              "sha256": "bbbb0c05873e7510a1f1ccf1d9e82bdbab2f4be3f1f3b989d0470f624d05b4db",
+              "size": 5270779,
+              "version": "2026-12-28-bbbb0c0",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB31099F0\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:46 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-df6f8d6",
+                  "sha256": "df6f8d63c80967136a61da2dc23116bf10a74036240639baa8b48086298a622b",
+                  "size": 5270765,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-54fb91b",
                   "sha256": "54fb91b95d158fee80337ede99bc481640d6fdfbaff0adff2a0d5d148d3d6860",
@@ -54798,12 +54912,6 @@
                   "sha256": "6eb06b4131a8ed32fd24d1eca4103ef486f2fbe69e77e7ac85d82479cccd80c0",
                   "size": 5229838,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-622ca82",
-                  "sha256": "622ca8240f56d59add36a37f895722122d3ba35d1926fa703a192efcdc5854de",
-                  "size": 5229837,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -54815,16 +54923,22 @@
             {
               "name": "Luma-Unity_Engine.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Unity_Engine.zip",
-              "sha256": "1dcd5a52ecc063deb76fd354e792f24f5dcbfcf2bb6341264954ea1374117f26",
-              "size": 5331387,
-              "version": "2026-12-27-1dcd5a5",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76A9357B\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:51 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Unity_Engine.zip",
+              "sha256": "421fef574183a72c9ffc1bc5c055df6db8250fb94e10237d10576516ac64ca95",
+              "size": 5331402,
+              "version": "2026-12-28-421fef5",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB2A641E7\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:45 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-1dcd5a5",
+                  "sha256": "1dcd5a52ecc063deb76fd354e792f24f5dcbfcf2bb6341264954ea1374117f26",
+                  "size": 5331387,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-331ce09",
                   "sha256": "331ce091cc3824a6e1a2b30b16caa85f21a471336d73882fc066212de876aa8e",
@@ -54938,28 +55052,28 @@
                   "sha256": "eb9d99a3a0c555b5012a3aa24ed1f8594e0ab72693a61e228ebb235bac501143",
                   "size": 5294931,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-91547c2",
-                  "sha256": "91547c2410f46f1b39e9900d395a526e86c097f11dcd8c267334b76a0631ee62",
-                  "size": 5294931,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             },
             {
               "name": "Luma-Unity_Engine-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Unity_Engine-x32.zip",
-              "sha256": "c9ed970f90b0242723baa266d1817b488d6013d33133523ffe9420d6092e9cf7",
-              "size": 4528506,
-              "version": "2026-12-27-c9ed970",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E7A772483\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:57 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Unity_Engine-x32.zip",
+              "sha256": "a4cd1b233e41ef81425aa6355d8b5a0162da5cff30c3ed1b757fb55cf46870f9",
+              "size": 4528523,
+              "version": "2026-12-28-a4cd1b2",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB262C4E9\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:44 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-c9ed970",
+                  "sha256": "c9ed970f90b0242723baa266d1817b488d6013d33133523ffe9420d6092e9cf7",
+                  "size": 4528506,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-b9a7141",
                   "sha256": "b9a71416bdcbd43cf78542ca00d4d7b8cca85ce1cb0308d9401b15ff86c00254",
@@ -55073,12 +55187,6 @@
                   "sha256": "ed0c109d9897dc81e4620f811579cb783630fdb2251c3528ae7598b316a38c60",
                   "size": 4464336,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-8dbeef9",
-                  "sha256": "8dbeef979146b2742f9f2e81091f691489601b7e6db7df4614d9f315be3c23f8",
-                  "size": 4464337,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -55090,16 +55198,22 @@
             {
               "name": "Luma-Unreal_Engine.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Unreal_Engine.zip",
-              "sha256": "a0310a1fb4250e4a90a8d0948b1256e69e51a8d5f23e334e9a09e3419c926b87",
-              "size": 130089803,
-              "version": "2026-12-27-a0310a1",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E87309CCB\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:18 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Unreal_Engine.zip",
+              "sha256": "783cca40ee6343a48ba80cffd95e5a9c2d0f459e55d803c36f5339b65d11c7bd",
+              "size": 132618037,
+              "version": "2026-12-28-783cca4",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABAFBEA78\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:59 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-a0310a1",
+                  "sha256": "a0310a1fb4250e4a90a8d0948b1256e69e51a8d5f23e334e9a09e3419c926b87",
+                  "size": 130089803,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-9040480",
                   "sha256": "9040480a285de219e74cae81e4caf4d55182509b6c6c36f6e4cff3f84b83266a",
@@ -55213,12 +55327,6 @@
                   "sha256": "2e5af486176134f605d53456a9650c1060ea98b1f75ba71ff6359f360cfb535e",
                   "size": 131732894,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-e5b3853",
-                  "sha256": "e5b3853d7fb5d92a485f7e36ac078c21e154758694a3c53ef2858ac69af1e0cd",
-                  "size": 131732894,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -55230,16 +55338,22 @@
             {
               "name": "Luma-Vanquish-x32.zip",
               "arch": "x86",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Vanquish-x32.zip",
-              "sha256": "5b989b735fcd20ea86cf15ce6e7a8a789c9b93cb17be82d38cfea71559c89792",
-              "size": 4470159,
-              "version": "2026-12-27-5b989b7",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E76643CDA\"",
-              "lastModified": "Sun, 27 Dec 2026 13:36:50 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Vanquish-x32.zip",
+              "sha256": "29080d080ab1ca63a40d8770befd7311c076829ff789b4a7321cfe984623be52",
+              "size": 4470176,
+              "version": "2026-12-28-29080d0",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CAB256C483\"",
+              "lastModified": "Mon, 28 Dec 2026 10:09:44 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-5b989b7",
+                  "sha256": "5b989b735fcd20ea86cf15ce6e7a8a789c9b93cb17be82d38cfea71559c89792",
+                  "size": 4470159,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-738980d",
                   "sha256": "738980dca6c4fb0aa8f3c6c6989dd81678cd2de8867ddd95416ab4379cb6bc0e",
@@ -55353,12 +55467,6 @@
                   "sha256": "2218cce8dc587f4b38b10e2ed926ff3da39c67ac078400233146f53daab886df",
                   "size": 4408876,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-12663e1",
-                  "sha256": "12663e189d1b44c4c6c53653a272691b15c9287b387380aecd1b860bf2c9e142",
-                  "size": 4408876,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -55370,16 +55478,22 @@
             {
               "name": "Luma-Watch_Dogs_2.zip",
               "arch": "x64",
-              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-905/Luma-Watch_Dogs_2.zip",
-              "sha256": "9860a7dc8f1b49d100f8e2720e14701b3d6894694d632a6e6e6088bea492446d",
-              "size": 37620177,
-              "version": "2026-12-27-9860a7d",
-              "firstSeen": "2026-12-27T22:15:40Z",
-              "verified": "2026-12-27",
-              "etag": "\"0x8DF641E82AC38F9\"",
-              "lastModified": "Sun, 27 Dec 2026 13:37:11 GMT",
+              "url": "https://github.com/Filoppi/Luma-Framework/releases/download/latest-917/Luma-Watch_Dogs_2.zip",
+              "sha256": "4fea6698a7a8608778d9e6af27e7f01278120ba8e8c7eb371d851642a1482709",
+              "size": 37620191,
+              "version": "2026-12-28-4fea669",
+              "firstSeen": "2026-12-28T22:27:27Z",
+              "verified": "2026-12-28",
+              "etag": "\"0x8DF64CABD665F6C\"",
+              "lastModified": "Mon, 28 Dec 2026 10:10:03 GMT",
               "mod": "luma",
               "history": [
+                {
+                  "version": "2026-12-27-9860a7d",
+                  "sha256": "9860a7dc8f1b49d100f8e2720e14701b3d6894694d632a6e6e6088bea492446d",
+                  "size": 37620177,
+                  "firstSeen": "2026-12-27T22:15:40Z"
+                },
                 {
                   "version": "2026-12-25-a28bfba",
                   "sha256": "a28bfbacc3d23140ff1d714b9f6a71507cc202b26426a70090f70d223b656286",
@@ -55493,12 +55607,6 @@
                   "sha256": "f5b06e245e6bc2bc5f7cfb1bb04d5f30deb41279874f3a8cb237df5a1ccabd46",
                   "size": 37450980,
                   "firstSeen": "2026-11-10T19:43:46Z"
-                },
-                {
-                  "version": "2026-11-10-b732c44",
-                  "sha256": "b732c444a129297203a1c7f44d5d45e34f6b8bb0887363f09e3b376b34322d6a",
-                  "size": 37450979,
-                  "firstSeen": "2026-11-10T07:17:35Z"
                 }
               ]
             }
@@ -58605,5 +58713,5 @@
       ]
     }
   },
-  "generated": "2026-12-28T06:29:46Z"
+  "generated": "2026-12-28T22:27:27Z"
 }
