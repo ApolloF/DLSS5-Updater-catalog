@@ -3,7 +3,7 @@
   "repository": "ApolloF/DLSS5-Updater-catalog",
   "sections": {
     "renodx": {
-      "updated": "2027-01-02T06:11:13Z",
+      "updated": "2027-01-02T13:43:12Z",
       "sources": [
         {
           "url": "https://github.com/clshortfuse/renodx/releases/download/snapshot/games-index.json",
@@ -142,8 +142,8 @@
               "version": "2027-01-02-96cdff5",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b384512-3ee6200\"",
-              "lastModified": "Sat, 02 Jan 2027 00:30:10 GMT",
+              "etag": "\"6b3844c1-3ee6200\"",
+              "lastModified": "Sat, 02 Jan 2027 00:28:49 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/96cdff5c78bc91e2-renodx-ue-extended.addon64",
               "history": [
@@ -2622,8 +2622,8 @@
               "version": "2027-01-02-7ce31b9",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3844c0-273000\"",
-              "lastModified": "Sat, 02 Jan 2027 00:28:48 GMT",
+              "etag": "\"6b384512-273000\"",
+              "lastModified": "Sat, 02 Jan 2027 00:30:10 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/7ce31b955a74b4bc-renodx-ryza2.addon64",
               "history": [
@@ -2788,8 +2788,8 @@
               "version": "2027-01-02-07dbcdf",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3844c1-274200\"",
-              "lastModified": "Sat, 02 Jan 2027 00:28:49 GMT",
+              "etag": "\"6b384512-274200\"",
+              "lastModified": "Sat, 02 Jan 2027 00:30:10 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/07dbcdfdf7e0910d-renodx-ryza3.addon64",
               "history": [
@@ -2982,9 +2982,9 @@
               "size": 6459392,
               "version": "2026-12-24-e85f0a4",
               "firstSeen": "2026-12-24T22:53:45Z",
-              "verified": "2027-01-01",
-              "etag": "\"6b2d7137-629000\"",
-              "lastModified": "Thu, 24 Dec 2026 19:23:35 GMT",
+              "verified": "2027-01-02",
+              "etag": "\"6b2d7114-629000\"",
+              "lastModified": "Thu, 24 Dec 2026 19:23:00 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/e85f0a4399bc76bf-renodx-atelierryzadx.addon64",
               "history": [
@@ -3229,8 +3229,8 @@
               "version": "2027-01-02-da2100f",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b384513-268800\"",
-              "lastModified": "Sat, 02 Jan 2027 00:30:11 GMT",
+              "etag": "\"6b3844c2-268800\"",
+              "lastModified": "Sat, 02 Jan 2027 00:28:50 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/da2100fc834ce192-renodx-yumia1.addon64",
               "history": [
@@ -4071,8 +4071,8 @@
               "version": "2027-01-02-ade87ee",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3844bf-25d400\"",
-              "lastModified": "Sat, 02 Jan 2027 00:28:47 GMT",
+              "etag": "\"6b384510-25d400\"",
+              "lastModified": "Sat, 02 Jan 2027 00:30:08 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/ade87ee6ca147c81-renodx-BerserkBotH.addon64",
               "history": [
@@ -7156,8 +7156,8 @@
               "version": "2027-01-02-edad98b",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3877f6-20e600\"",
-              "lastModified": "Sat, 02 Jan 2027 04:07:18 GMT",
+              "etag": "\"6b387840-20e600\"",
+              "lastModified": "Sat, 02 Jan 2027 04:08:32 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/edad98bd00507943-renodx-daysgone.addon64",
               "history": [
@@ -9018,8 +9018,8 @@
               "version": "2027-01-02-68912d3",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3877f5-282000\"",
-              "lastModified": "Sat, 02 Jan 2027 04:07:17 GMT",
+              "etag": "\"6b387840-282000\"",
+              "lastModified": "Sat, 02 Jan 2027 04:08:32 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/68912d36733673ba-renodx-dragonsdogma2.addon64",
               "history": [
@@ -10315,8 +10315,8 @@
               "version": "2027-01-02-6842218",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3844bf-273a00\"",
-              "lastModified": "Sat, 02 Jan 2027 00:28:47 GMT",
+              "etag": "\"6b384511-273a00\"",
+              "lastModified": "Sat, 02 Jan 2027 00:30:09 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/68422180f36e46a1-renodx-fantasianneodimension.addon64",
               "history": [
@@ -10887,8 +10887,8 @@
               "version": "2026-10-21-d3da9e7",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2027-01-02",
-              "etag": "\"6abc1287-22ca00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:27 GMT",
+              "etag": "\"6abc1288-22ca00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/d3da9e7fc06e4be2-renodx-fatesamurairemnant.addon64",
               "history": []
@@ -11462,8 +11462,8 @@
               "version": "2027-01-02-07a056d",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3877f6-2a1200\"",
-              "lastModified": "Sat, 02 Jan 2027 04:07:18 GMT",
+              "etag": "\"6b387840-2a1200\"",
+              "lastModified": "Sat, 02 Jan 2027 04:08:32 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/07a056d9ec3645d7-renodx-forzahorizon6.addon64",
               "history": [
@@ -12681,8 +12681,8 @@
               "version": "2026-12-10-b128b8a",
               "firstSeen": "2026-12-10T22:41:30Z",
               "verified": "2027-01-02",
-              "etag": "\"6b1a17f1-4b4800\"",
-              "lastModified": "Thu, 10 Dec 2026 03:09:37 GMT",
+              "etag": "\"6b1a17ef-4b4800\"",
+              "lastModified": "Thu, 10 Dec 2026 03:09:35 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/b128b8a8d05228da-renodx-guildwars2.addon64",
               "history": [
@@ -13338,8 +13338,8 @@
               "version": "2027-01-02-81edb60",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b387840-33a600\"",
-              "lastModified": "Sat, 02 Jan 2027 04:08:32 GMT",
+              "etag": "\"6b3877f5-33a600\"",
+              "lastModified": "Sat, 02 Jan 2027 04:07:17 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/81edb60736f38ab8-renodx-helldivers2.addon64",
               "history": [
@@ -15037,9 +15037,9 @@
               "size": 2624512,
               "version": "2026-10-21-981cd8e",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2027-01-01",
-              "etag": "\"6ac0e4b3-280c00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "verified": "2027-01-02",
+              "etag": "\"6ac0e4b0-280c00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:12 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/981cd8e6908c2a9c-renodx-legohpc.addon64",
               "history": []
@@ -15071,8 +15071,8 @@
               "version": "2027-01-02-a85b724",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3844c1-1e3200\"",
-              "lastModified": "Sat, 02 Jan 2027 00:28:49 GMT",
+              "etag": "\"6b384513-1e3200\"",
+              "lastModified": "Sat, 02 Jan 2027 00:30:11 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/a85b72455cf46bbd-renodx-yakuzapirates.addon64",
               "history": [
@@ -15512,9 +15512,9 @@
               "size": 2549248,
               "version": "2026-10-21-3066452",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2027-01-01",
-              "etag": "\"6ac0e4b1-26e600\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
+              "verified": "2027-01-02",
+              "etag": "\"6ac0e4b3-26e600\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/3066452bb45a826e-renodx-lm3.addon64",
               "history": []
@@ -15927,9 +15927,9 @@
               "size": 2532352,
               "version": "2026-10-21-9cdf896",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2027-01-01",
-              "etag": "\"6ac0e4b2-26a400\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "verified": "2027-01-02",
+              "etag": "\"6ac0e4b3-26a400\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/9cdf8966f6d53c69-renodx-mk8.addon64",
               "history": []
@@ -17198,9 +17198,9 @@
               "size": 2526720,
               "version": "2026-10-21-9eb522e",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-31",
-              "etag": "\"6ac0e4b2-268e00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "verified": "2027-01-02",
+              "etag": "\"6ac0e4b1-268e00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:13 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/9eb522e5066e82a5-renodx-mhgu.addon64",
               "history": []
@@ -17739,9 +17739,9 @@
               "size": 2296832,
               "version": "2026-10-21-8a22097",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-31",
-              "etag": "\"6abc1288-230c00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
+              "verified": "2027-01-02",
+              "etag": "\"6abc1289-230c00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/8a22097869d7dfff-renodx-nierreplicant.addon64",
               "history": []
@@ -17935,8 +17935,8 @@
               "version": "2027-01-02-f07070f",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b384512-25ee00\"",
-              "lastModified": "Sat, 02 Jan 2027 00:30:10 GMT",
+              "etag": "\"6b3844c0-25ee00\"",
+              "lastModified": "Sat, 02 Jan 2027 00:28:48 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/f07070f5b6220b01-renodx-nightsofazure2.addon64",
               "history": [
@@ -18373,9 +18373,9 @@
               "size": 2292224,
               "version": "2026-10-21-6492fe9",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2026-12-30",
-              "etag": "\"6abc1289-22fa00\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
+              "verified": "2027-01-02",
+              "etag": "\"6abc1288-22fa00\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:28 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/6492fe9e62d90fdc-renodx-nioh2.addon64",
               "history": []
@@ -19273,8 +19273,8 @@
               "version": "2027-01-02-90c7871",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3844c0-29f200\"",
-              "lastModified": "Sat, 02 Jan 2027 00:28:48 GMT",
+              "etag": "\"6b3844c1-29f200\"",
+              "lastModified": "Sat, 02 Jan 2027 00:28:49 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/90c78713ea15e26b-renodx-pathfinder2wotr.addon64",
               "history": [
@@ -19970,8 +19970,8 @@
               "version": "2027-01-02-8523ae2",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3844c0-270800\"",
-              "lastModified": "Sat, 02 Jan 2027 00:28:48 GMT",
+              "etag": "\"6b3844c1-270800\"",
+              "lastModified": "Sat, 02 Jan 2027 00:28:49 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/8523ae2798e5b789-renodx-raidou.addon64",
               "history": [
@@ -21224,8 +21224,8 @@
               "version": "2026-10-21-a584be1",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2027-01-02",
-              "etag": "\"6abc1289-258800\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
+              "etag": "\"6abc128a-258800\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/a584be15610172e5-renodx-rotsp.addon64",
               "history": []
@@ -22734,8 +22734,8 @@
               "version": "2027-01-02-613658b",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3844c1-340400\"",
-              "lastModified": "Sat, 02 Jan 2027 00:28:49 GMT",
+              "etag": "\"6b3844c0-340400\"",
+              "lastModified": "Sat, 02 Jan 2027 00:28:48 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/613658b84f5730c4-renodx-smt5.addon64",
               "history": [
@@ -23982,8 +23982,8 @@
               "version": "2026-10-21-9345234",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2027-01-02",
-              "etag": "\"6ac0e4b4-2d6000\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:16 GMT",
+              "etag": "\"6ac0e4b3-2d6000\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/93452345af06d1cf-renodx-splatoon2.addon64",
               "history": []
@@ -24015,8 +24015,8 @@
               "version": "2026-10-21-8efd95c",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2027-01-02",
-              "etag": "\"6ac0e4b2-28de00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "etag": "\"6ac0e4b4-28de00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:16 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/8efd95c6d9472165-renodx-splatoon3.addon64",
               "history": []
@@ -24595,8 +24595,8 @@
               "version": "2026-10-21-266ef81",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2027-01-02",
-              "etag": "\"6abc128a-22e200\"",
-              "lastModified": "Tue, 29 Sep 2026 19:33:30 GMT",
+              "etag": "\"6abc1289-22e200\"",
+              "lastModified": "Tue, 29 Sep 2026 19:33:29 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/266ef81bbca05104-renodx-sopffo.addon64",
               "history": []
@@ -25596,8 +25596,8 @@
               "version": "2026-12-27-a6b900f",
               "firstSeen": "2026-12-27T05:43:57Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3063b1-340400\"",
-              "lastModified": "Sun, 27 Dec 2026 01:02:41 GMT",
+              "etag": "\"6b3063b0-340400\"",
+              "lastModified": "Sun, 27 Dec 2026 01:02:40 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/a6b900fddd623fa5-renodx-callistoprotocol.addon64",
               "history": [
@@ -25896,8 +25896,8 @@
               "version": "2027-01-02-9e3e157",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3844c1-268c00\"",
-              "lastModified": "Sat, 02 Jan 2027 00:28:49 GMT",
+              "etag": "\"6b384512-268c00\"",
+              "lastModified": "Sat, 02 Jan 2027 00:30:10 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/9e3e157e70ade596-renodx-tew2.addon64",
               "history": [
@@ -26062,8 +26062,8 @@
               "version": "2027-01-02-1d74f02",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b384510-2b6000\"",
-              "lastModified": "Sat, 02 Jan 2027 00:30:08 GMT",
+              "etag": "\"6b3844bf-2b6000\"",
+              "lastModified": "Sat, 02 Jan 2027 00:28:47 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/1d74f023c994cb16-renodx-bersekerKhazan.addon64",
               "history": [
@@ -26317,9 +26317,9 @@
               "size": 2766848,
               "version": "2026-12-10-b02d7ad",
               "firstSeen": "2026-12-10T22:41:30Z",
-              "verified": "2027-01-01",
-              "etag": "\"6b1a17f2-2a3800\"",
-              "lastModified": "Thu, 10 Dec 2026 03:09:38 GMT",
+              "verified": "2027-01-02",
+              "etag": "\"6b1a17f4-2a3800\"",
+              "lastModified": "Thu, 10 Dec 2026 03:09:40 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-12/b02d7ad33fff1549-renodx-vanhelsingfinalcut.addon64",
               "history": [
@@ -26595,8 +26595,8 @@
               "version": "2026-10-21-160dd57",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2027-01-02",
-              "etag": "\"6ac0e4b2-2aa600\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
+              "etag": "\"6ac0e4b0-2aa600\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:12 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/160dd578ad65a8e1-renodx-botw.addon64",
               "history": []
@@ -27133,8 +27133,8 @@
               "version": "2027-01-02-6920d2f",
               "firstSeen": "2027-01-02T06:11:13Z",
               "verified": "2027-01-02",
-              "etag": "\"6b3877f7-3b6000\"",
-              "lastModified": "Sat, 02 Jan 2027 04:07:19 GMT",
+              "etag": "\"6b3877f8-3b6000\"",
+              "lastModified": "Sat, 02 Jan 2027 04:07:20 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2027-01/6920d2f55a7c21f2-renodx-thewitcher3remastered.addon64",
               "history": [
@@ -27758,8 +27758,8 @@
               "version": "2026-10-21-113bd81",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2027-01-02",
-              "etag": "\"6999a1c8-c3c00\"",
-              "lastModified": "Sat, 21 Feb 2026 12:15:04 GMT",
+              "etag": "\"6999a1c7-c3c00\"",
+              "lastModified": "Sat, 21 Feb 2026 12:15:03 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/113bd81b2bd48d12-renodx-tw-3kingdoms.addon64",
               "history": []
@@ -29069,9 +29069,9 @@
               "size": 3161088,
               "version": "2026-10-21-81ea767",
               "firstSeen": "2026-10-21T07:18:45Z",
-              "verified": "2027-01-01",
-              "etag": "\"6ac0e4b5-303c00\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:17 GMT",
+              "verified": "2027-01-02",
+              "etag": "\"6ac0e4b2-303c00\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:14 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/81ea767c9e2ed5ee-renodx-xenobladechronicles.addon64",
               "history": []
@@ -29103,8 +29103,8 @@
               "version": "2026-10-21-38a37de",
               "firstSeen": "2026-10-21T07:18:45Z",
               "verified": "2027-01-02",
-              "etag": "\"6ac0e4b3-267600\"",
-              "lastModified": "Sat, 03 Oct 2026 11:19:15 GMT",
+              "etag": "\"6ac0e4b5-267600\"",
+              "lastModified": "Sat, 03 Oct 2026 11:19:17 GMT",
               "license": "MIT",
               "mirrorUrl": "https://github.com/ApolloF/DLSS5-Updater-catalog/releases/download/mirror-2026-10/38a37de1048e6d6b-renodx-xbcx.addon64",
               "history": []
@@ -35863,7 +35863,7 @@
       ]
     },
     "shaderPacks": {
-      "updated": "2027-01-01T06:53:17Z",
+      "updated": "2027-01-02T13:43:12Z",
       "source": "shader-packs.json",
       "packs": [
         {
@@ -36792,22 +36792,22 @@
           "default": false,
           "source": "branch",
           "ref": "master",
-          "commit": "36bdbf3ad60f77d7b5e7a4acb07068bee7fb1c60",
-          "version": "36bdbf3",
+          "commit": "27439b2ff92982c057d8801c6c93a6b0713869a1",
+          "version": "27439b2",
           "file": {
-            "name": "fubax-shaders-36bdbf3.zip",
+            "name": "fubax-shaders-27439b2.zip",
             "arch": "both",
-            "url": "https://github.com/Fubaxiusz/fubax-shaders/archive/36bdbf3ad60f77d7b5e7a4acb07068bee7fb1c60.zip",
-            "sha256": "63c9ffb5802afd976d0d870d88413103ff3c82a134ff3d741008b25569ffd65c",
-            "size": 3527464,
-            "version": "2026-12-29-63c9ffb",
-            "firstSeen": "2026-12-29T19:57:13Z",
-            "verified": "2026-12-29",
-            "etag": "\"639a3e0829617d8d365283119287b72c67fb966161cf3259ebc54a1654513c43\"",
+            "url": "https://github.com/Fubaxiusz/fubax-shaders/archive/27439b2ff92982c057d8801c6c93a6b0713869a1.zip",
+            "sha256": "bceb2924883e7233ce89787f35c50d16e4bad12b06507bf8333baabf935f887b",
+            "size": 3527919,
+            "version": "2027-01-02-bceb292",
+            "firstSeen": "2027-01-02T13:43:12Z",
+            "verified": "2027-01-02",
+            "etag": "\"6aa335287bf0c0e6a2a4748b50d17e41a22fa77b532a47b810c687f83c7963fa\"",
             "mod": "fubax",
             "layout": {
-              "shadersDir": "fubax-shaders-36bdbf3ad60f77d7b5e7a4acb07068bee7fb1c60/Shaders/",
-              "texturesDir": "fubax-shaders-36bdbf3ad60f77d7b5e7a4acb07068bee7fb1c60/Textures/",
+              "shadersDir": "fubax-shaders-27439b2ff92982c057d8801c6c93a6b0713869a1/Shaders/",
+              "texturesDir": "fubax-shaders-27439b2ff92982c057d8801c6c93a6b0713869a1/Textures/",
               "effects": [
                 "AspectRatio.fx",
                 "BeforeAfter.fx",
@@ -36840,6 +36840,12 @@
               "textureFiles": 4
             },
             "history": [
+              {
+                "version": "2026-12-29-63c9ffb",
+                "sha256": "63c9ffb5802afd976d0d870d88413103ff3c82a134ff3d741008b25569ffd65c",
+                "size": 3527464,
+                "firstSeen": "2026-12-29T19:57:13Z"
+              },
               {
                 "version": "2026-10-21-578473b",
                 "sha256": "578473bc1266ac4d498313ea39e611e4d9405bf29b8e2393e7f381d53046607d",
@@ -36897,7 +36903,7 @@
       ]
     },
     "frameLimiters": {
-      "updated": "2027-01-01T19:51:30Z",
+      "updated": "2027-01-02T13:43:12Z",
       "sources": [
         {
           "url": "https://api.github.com/repos/RankFTW/ReLimiter/releases/latest",
@@ -37243,16 +37249,22 @@
               "name": "zzz_display_commander.addon64",
               "arch": "x64",
               "url": "https://github.com/pmnoxx/display-commander/releases/download/latest/zzz_display_commander.addon64",
-              "sha256": "c1c0c09e3b92006662b2db1257de84735a2feeb2b2f75afba000bae110d4e09b",
-              "size": 2256384,
-              "version": "2027-01-01-c1c0c09",
-              "firstSeen": "2027-01-01T19:51:30Z",
-              "verified": "2027-01-01",
-              "etag": "\"0x8DF683CFE33613E\"",
-              "lastModified": "Fri, 01 Jan 2027 19:25:28 GMT",
+              "sha256": "fb0932942d3e232f7c7395d364ea655e936cede86e01de86004c4cea74c70ceb",
+              "size": 2272256,
+              "version": "2027-01-02-fb09329",
+              "firstSeen": "2027-01-02T13:43:12Z",
+              "verified": "2027-01-02",
+              "etag": "\"0x8DF68A080187453\"",
+              "lastModified": "Sat, 02 Jan 2027 07:17:46 GMT",
               "license": "AGPL-3.0",
               "mod": "display-commander",
               "history": [
+                {
+                  "version": "2027-01-01-c1c0c09",
+                  "sha256": "c1c0c09e3b92006662b2db1257de84735a2feeb2b2f75afba000bae110d4e09b",
+                  "size": 2256384,
+                  "firstSeen": "2027-01-01T19:51:30Z"
+                },
                 {
                   "version": "2027-01-01-b4f9208",
                   "sha256": "b4f920837ae30debf0723602f0b563628b42e35c8d2f089a27edec49ece251f1",
@@ -37366,12 +37378,6 @@
                   "sha256": "304b3a680b2108b4be78622f94359cf397f9d024e1d979a501278544ff4ab2ed",
                   "size": 1500160,
                   "firstSeen": "2026-11-15T06:30:19Z"
-                },
-                {
-                  "version": "2026-11-09-601dc01",
-                  "sha256": "601dc01193dafbf31fe4dcad523edc6346cb8afa992b366a499f7416f8d550f6",
-                  "size": 1500160,
-                  "firstSeen": "2026-11-09T06:26:24Z"
                 }
               ]
             },
@@ -37379,16 +37385,22 @@
               "name": "zzz_display_commander.addon32",
               "arch": "x86",
               "url": "https://github.com/pmnoxx/display-commander/releases/download/latest/zzz_display_commander.addon32",
-              "sha256": "3891eb65b23a24b5ff0efa40f23550275fd89c10b0752a97e6d990cdc5153854",
-              "size": 2003968,
-              "version": "2027-01-01-3891eb6",
-              "firstSeen": "2027-01-01T19:51:30Z",
-              "verified": "2027-01-01",
-              "etag": "\"0x8DF683CFFD48C03\"",
-              "lastModified": "Fri, 01 Jan 2027 19:25:30 GMT",
+              "sha256": "8191d544b99a6fa105f6a0b86a9825ff49bafd9ed9fe0df88ebc6b156456b8c0",
+              "size": 2020352,
+              "version": "2027-01-02-8191d54",
+              "firstSeen": "2027-01-02T13:43:12Z",
+              "verified": "2027-01-02",
+              "etag": "\"0x8DF68A08014CF18\"",
+              "lastModified": "Sat, 02 Jan 2027 07:17:46 GMT",
               "license": "AGPL-3.0",
               "mod": "display-commander",
               "history": [
+                {
+                  "version": "2027-01-01-3891eb6",
+                  "sha256": "3891eb65b23a24b5ff0efa40f23550275fd89c10b0752a97e6d990cdc5153854",
+                  "size": 2003968,
+                  "firstSeen": "2027-01-01T19:51:30Z"
+                },
                 {
                   "version": "2027-01-01-74b828c",
                   "sha256": "74b828c8bab139c1fb04932aec1346a9c46b7920044c838bbeed8888c9c1e8fa",
@@ -37502,12 +37514,6 @@
                   "sha256": "da000c55ae307f5caab3856bf570f459aebac030efd873da3b20830102e4a46a",
                   "size": 1223680,
                   "firstSeen": "2026-11-15T06:30:19Z"
-                },
-                {
-                  "version": "2026-11-09-58a6690",
-                  "sha256": "58a66909fe6786621f6f32c19d3b6a18333322fdc7d35b277261fc3315a74ae7",
-                  "size": 1223680,
-                  "firstSeen": "2026-11-09T06:26:24Z"
                 }
               ]
             }
@@ -58986,5 +58992,5 @@
       ]
     }
   },
-  "generated": "2027-01-02T06:11:13Z"
+  "generated": "2027-01-02T13:43:12Z"
 }
